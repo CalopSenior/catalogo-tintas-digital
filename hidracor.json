@@ -1,0 +1,1536 @@
+[
+  {
+    "nome": "Amarelo",
+    "rgb": {
+      "r": 247,
+      "g": 208,
+      "b": 51
+    },
+    "hex": "#F7D033",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo 2",
+    "rgb": {
+      "r": 249,
+      "g": 221,
+      "b": 140
+    },
+    "hex": "#F9DD8C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo 3",
+    "rgb": {
+      "r": 255,
+      "g": 173,
+      "b": 0
+    },
+    "hex": "#FFAD00",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Canário",
+    "rgb": {
+      "r": 255,
+      "g": 206,
+      "b": 97
+    },
+    "hex": "#FFCE61",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Canário 2",
+    "rgb": {
+      "r": 255,
+      "g": 217,
+      "b": 59
+    },
+    "hex": "#FFD93B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Demarcação",
+    "rgb": {
+      "r": 237,
+      "g": 177,
+      "b": 87
+    },
+    "hex": "#EDB157",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Girassol",
+    "rgb": {
+      "r": 255,
+      "g": 229,
+      "b": 57
+    },
+    "hex": "#FFE539",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Terra",
+    "rgb": {
+      "r": 242,
+      "g": 208,
+      "b": 112
+    },
+    "hex": "#F2D070",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Vanilla",
+    "rgb": {
+      "r": 245,
+      "g": 216,
+      "b": 172
+    },
+    "hex": "#F5D8AC",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Areia",
+    "rgb": {
+      "r": 222,
+      "g": 211,
+      "b": 181
+    },
+    "hex": "#DED3B5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Areia 2",
+    "rgb": {
+      "r": 224,
+      "g": 205,
+      "b": 180
+    },
+    "hex": "#E0CDB4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul",
+    "rgb": {
+      "r": 32,
+      "g": 82,
+      "b": 124
+    },
+    "hex": "#20527C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul 2",
+    "rgb": {
+      "r": 36,
+      "g": 109,
+      "b": 164
+    },
+    "hex": "#246DA4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Celeste",
+    "rgb": {
+      "r": 136,
+      "g": 188,
+      "b": 198
+    },
+    "hex": "#88BCC6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Céu",
+    "rgb": {
+      "r": 104,
+      "g": 158,
+      "b": 211
+    },
+    "hex": "#689ED3",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Del Rei",
+    "rgb": {
+      "r": 1,
+      "g": 45,
+      "b": 94
+    },
+    "hex": "#012D5E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Del Rey",
+    "rgb": {
+      "r": 1,
+      "g": 45,
+      "b": 94
+    },
+    "hex": "#012D5E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul França",
+    "rgb": {
+      "r": 0,
+      "g": 90,
+      "b": 140
+    },
+    "hex": "#005A8C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Mediterrâneo",
+    "rgb": {
+      "r": 154,
+      "g": 211,
+      "b": 237
+    },
+    "hex": "#9AD3ED",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Pavão",
+    "rgb": {
+      "r": 156,
+      "g": 191,
+      "b": 211
+    },
+    "hex": "#9CBFD3",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Pavão 2",
+    "rgb": {
+      "r": 194,
+      "g": 212,
+      "b": 224
+    },
+    "hex": "#C2D4E0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Profundo",
+    "rgb": {
+      "r": 17,
+      "g": 59,
+      "b": 127
+    },
+    "hex": "#113B7F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Turquesa",
+    "rgb": {
+      "r": 0,
+      "g": 134,
+      "b": 183
+    },
+    "hex": "#0086B7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Barcelona",
+    "rgb": {
+      "r": 251,
+      "g": 141,
+      "b": 76
+    },
+    "hex": "#FB8D4C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Bessa",
+    "rgb": {
+      "r": 249,
+      "g": 231,
+      "b": 185
+    },
+    "hex": "#F9E7B9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Bessa 2",
+    "rgb": {
+      "r": 254,
+      "g": 246,
+      "b": 199
+    },
+    "hex": "#FEF6C7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco Gelo",
+    "rgb": {
+      "r": 203,
+      "g": 209,
+      "b": 197
+    },
+    "hex": "#CBD1C5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco Gelo 2",
+    "rgb": {
+      "r": 222,
+      "g": 215,
+      "b": 203
+    },
+    "hex": "#DED7CB",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco Gelo 3",
+    "rgb": {
+      "r": 235,
+      "g": 235,
+      "b": 233
+    },
+    "hex": "#EBEBE9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco Neve",
+    "rgb": {
+      "r": 238,
+      "g": 235,
+      "b": 228
+    },
+    "hex": "#EEEBE4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco Neve 2",
+    "rgb": {
+      "r": 239,
+      "g": 248,
+      "b": 255
+    },
+    "hex": "#EFF8FF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco Neve 3",
+    "rgb": {
+      "r": 245,
+      "g": 244,
+      "b": 242
+    },
+    "hex": "#F5F4F2",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco Neve 4",
+    "rgb": {
+      "r": 250,
+      "g": 251,
+      "b": 246
+    },
+    "hex": "#FAFBF6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Camurça",
+    "rgb": {
+      "r": 196,
+      "g": 167,
+      "b": 141
+    },
+    "hex": "#C4A78D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cerâmica",
+    "rgb": {
+      "r": 167,
+      "g": 95,
+      "b": 70
+    },
+    "hex": "#A75F46",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Chocolate",
+    "rgb": {
+      "r": 97,
+      "g": 73,
+      "b": 62
+    },
+    "hex": "#61493E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza",
+    "rgb": {
+      "r": 112,
+      "g": 114,
+      "b": 109
+    },
+    "hex": "#70726D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza 2",
+    "rgb": {
+      "r": 125,
+      "g": 127,
+      "b": 128
+    },
+    "hex": "#7D7F80",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Claro",
+    "rgb": {
+      "r": 187,
+      "g": 188,
+      "b": 177
+    },
+    "hex": "#BBBCB1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Claro 2",
+    "rgb": {
+      "r": 188,
+      "g": 188,
+      "b": 167
+    },
+    "hex": "#BCBCA7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Claro 3",
+    "rgb": {
+      "r": 219,
+      "g": 215,
+      "b": 212
+    },
+    "hex": "#DBD7D4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Escuro",
+    "rgb": {
+      "r": 74,
+      "g": 75,
+      "b": 76
+    },
+    "hex": "#4A4B4C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Escuro 2",
+    "rgb": {
+      "r": 89,
+      "g": 104,
+      "b": 109
+    },
+    "hex": "#59686D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Escuro 3",
+    "rgb": {
+      "r": 91,
+      "g": 97,
+      "b": 95
+    },
+    "hex": "#5B615F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Médio",
+    "rgb": {
+      "r": 112,
+      "g": 119,
+      "b": 117
+    },
+    "hex": "#707775",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Médio 2",
+    "rgb": {
+      "r": 141,
+      "g": 156,
+      "b": 153
+    },
+    "hex": "#8D9C99",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza médio",
+    "rgb": {
+      "r": 144,
+      "g": 155,
+      "b": 151
+    },
+    "hex": "#909B97",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Médio 3",
+    "rgb": {
+      "r": 166,
+      "g": 166,
+      "b": 166
+    },
+    "hex": "#A6A6A6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Níquel",
+    "rgb": {
+      "r": 126,
+      "g": 126,
+      "b": 120
+    },
+    "hex": "#7E7E78",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Concreto",
+    "rgb": {
+      "r": 137,
+      "g": 128,
+      "b": 110
+    },
+    "hex": "#89806E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Concreto 2",
+    "rgb": {
+      "r": 163,
+      "g": 149,
+      "b": 124
+    },
+    "hex": "#A3957C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Creme",
+    "rgb": {
+      "r": 249,
+      "g": 235,
+      "b": 189
+    },
+    "hex": "#F9EBBD",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cromo Suave",
+    "rgb": {
+      "r": 229,
+      "g": 183,
+      "b": 128
+    },
+    "hex": "#E5B780",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Céu de Chuva",
+    "rgb": {
+      "r": 179,
+      "g": 168,
+      "b": 168
+    },
+    "hex": "#B3A8A8",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Damasco",
+    "rgb": {
+      "r": 248,
+      "g": 182,
+      "b": 136
+    },
+    "hex": "#F8B688",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Flamingo",
+    "rgb": {
+      "r": 222,
+      "g": 156,
+      "b": 123
+    },
+    "hex": "#DE9C7B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Framboesa",
+    "rgb": {
+      "r": 191,
+      "g": 78,
+      "b": 95
+    },
+    "hex": "#BF4E5F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Guarujá",
+    "rgb": {
+      "r": 202,
+      "g": 213,
+      "b": 231
+    },
+    "hex": "#CAD5E7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Laranja",
+    "rgb": {
+      "r": 237,
+      "g": 85,
+      "b": 0
+    },
+    "hex": "#ED5500",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Laranja 2",
+    "rgb": {
+      "r": 248,
+      "g": 169,
+      "b": 69
+    },
+    "hex": "#F8A945",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Laranja Havaí",
+    "rgb": {
+      "r": 198,
+      "g": 94,
+      "b": 40
+    },
+    "hex": "#C65E28",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Laranja Propaganda",
+    "rgb": {
+      "r": 215,
+      "g": 91,
+      "b": 56
+    },
+    "hex": "#D75B38",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Lilás",
+    "rgb": {
+      "r": 109,
+      "g": 132,
+      "b": 183
+    },
+    "hex": "#6D84B7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Lilás Atrevido",
+    "rgb": {
+      "r": 159,
+      "g": 82,
+      "b": 120
+    },
+    "hex": "#9F5278",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Malva",
+    "rgb": {
+      "r": 183,
+      "g": 239,
+      "b": 172
+    },
+    "hex": "#B7EFAC",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marfim",
+    "rgb": {
+      "r": 237,
+      "g": 218,
+      "b": 186
+    },
+    "hex": "#EDDABA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marfim 2",
+    "rgb": {
+      "r": 240,
+      "g": 225,
+      "b": 180
+    },
+    "hex": "#F0E1B4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marfim 3",
+    "rgb": {
+      "r": 244,
+      "g": 222,
+      "b": 175
+    },
+    "hex": "#F4DEAF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marrom",
+    "rgb": {
+      "r": 121,
+      "g": 70,
+      "b": 46
+    },
+    "hex": "#79462E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marrom Conhaque",
+    "rgb": {
+      "r": 145,
+      "g": 93,
+      "b": 53
+    },
+    "hex": "#915D35",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marrom Tabaco",
+    "rgb": {
+      "r": 97,
+      "g": 50,
+      "b": 6
+    },
+    "hex": "#613206",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Melancia",
+    "rgb": {
+      "r": 207,
+      "g": 91,
+      "b": 98
+    },
+    "hex": "#CF5B62",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Moxotó",
+    "rgb": {
+      "r": 49,
+      "g": 91,
+      "b": 118
+    },
+    "hex": "#315B76",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Ocre",
+    "rgb": {
+      "r": 210,
+      "g": 146,
+      "b": 80
+    },
+    "hex": "#D29250",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Ocre 2",
+    "rgb": {
+      "r": 220,
+      "g": 157,
+      "b": 63
+    },
+    "hex": "#DC9D3F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Ocre Colonial",
+    "rgb": {
+      "r": 210,
+      "g": 146,
+      "b": 80
+    },
+    "hex": "#D29250",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Onça",
+    "rgb": {
+      "r": 252,
+      "g": 192,
+      "b": 75
+    },
+    "hex": "#FCC04B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Palha",
+    "rgb": {
+      "r": 237,
+      "g": 227,
+      "b": 191
+    },
+    "hex": "#EDE3BF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pitanga",
+    "rgb": {
+      "r": 210,
+      "g": 88,
+      "b": 83
+    },
+    "hex": "#D25853",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Platina",
+    "rgb": {
+      "r": 170,
+      "g": 185,
+      "b": 182
+    },
+    "hex": "#AAB9B6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Preto",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    },
+    "hex": "#000000",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Preto 2",
+    "rgb": {
+      "r": 10,
+      "g": 23,
+      "b": 13
+    },
+    "hex": "#0A170D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Preto 3",
+    "rgb": {
+      "r": 54,
+      "g": 54,
+      "b": 53
+    },
+    "hex": "#363635",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pérola",
+    "rgb": {
+      "r": 241,
+      "g": 224,
+      "b": 199
+    },
+    "hex": "#F1E0C7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pérola 2",
+    "rgb": {
+      "r": 247,
+      "g": 237,
+      "b": 198
+    },
+    "hex": "#F7EDC6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pérola Intenso",
+    "rgb": {
+      "r": 233,
+      "g": 208,
+      "b": 177
+    },
+    "hex": "#E9D0B1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pêssego",
+    "rgb": {
+      "r": 234,
+      "g": 197,
+      "b": 160
+    },
+    "hex": "#EAC5A0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pêssego 2",
+    "rgb": {
+      "r": 235,
+      "g": 193,
+      "b": 169
+    },
+    "hex": "#EBC1A9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Rosa Grená",
+    "rgb": {
+      "r": 242,
+      "g": 164,
+      "b": 173
+    },
+    "hex": "#F2A4AD",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Rosa Lótus",
+    "rgb": {
+      "r": 196,
+      "g": 108,
+      "b": 152
+    },
+    "hex": "#C46C98",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Rosa Pétala",
+    "rgb": {
+      "r": 226,
+      "g": 191,
+      "b": 184
+    },
+    "hex": "#E2BFB8",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde",
+    "rgb": {
+      "r": 0,
+      "g": 102,
+      "b": 49
+    },
+    "hex": "#006631",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde 2",
+    "rgb": {
+      "r": 83,
+      "g": 106,
+      "b": 77
+    },
+    "hex": "#536A4D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Amazonas",
+    "rgb": {
+      "r": 194,
+      "g": 218,
+      "b": 200
+    },
+    "hex": "#C2DAC8",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Amazonas 2",
+    "rgb": {
+      "r": 197,
+      "g": 239,
+      "b": 209
+    },
+    "hex": "#C5EFD1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Campo",
+    "rgb": {
+      "r": 59,
+      "g": 138,
+      "b": 72
+    },
+    "hex": "#3B8A48",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Cítrico",
+    "rgb": {
+      "r": 244,
+      "g": 255,
+      "b": 181
+    },
+    "hex": "#F4FFB5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Esmeralda",
+    "rgb": {
+      "r": 0,
+      "g": 125,
+      "b": 128
+    },
+    "hex": "#007D80",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Folha",
+    "rgb": {
+      "r": 18,
+      "g": 82,
+      "b": 32
+    },
+    "hex": "#125220",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Folha 2",
+    "rgb": {
+      "r": 71,
+      "g": 112,
+      "b": 74
+    },
+    "hex": "#47704A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Kiwi",
+    "rgb": {
+      "r": 167,
+      "g": 164,
+      "b": 122
+    },
+    "hex": "#A7A47A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Limão",
+    "rgb": {
+      "r": 175,
+      "g": 197,
+      "b": 110
+    },
+    "hex": "#AFC56E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Musgo",
+    "rgb": {
+      "r": 89,
+      "g": 96,
+      "b": 51
+    },
+    "hex": "#596033",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Nilo",
+    "rgb": {
+      "r": 85,
+      "g": 160,
+      "b": 104
+    },
+    "hex": "#55A068",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Primavera",
+    "rgb": {
+      "r": 166,
+      "g": 191,
+      "b": 145
+    },
+    "hex": "#A6BF91",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Primavera 2",
+    "rgb": {
+      "r": 198,
+      "g": 214,
+      "b": 152
+    },
+    "hex": "#C6D698",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Água",
+    "rgb": {
+      "r": 0,
+      "g": 171,
+      "b": 150
+    },
+    "hex": "#00AB96",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho",
+    "rgb": {
+      "r": 136,
+      "g": 72,
+      "b": 62
+    },
+    "hex": "#88483E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho 2",
+    "rgb": {
+      "r": 183,
+      "g": 6,
+      "b": 0
+    },
+    "hex": "#B70600",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho 3",
+    "rgb": {
+      "r": 205,
+      "g": 67,
+      "b": 63
+    },
+    "hex": "#CD433F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho Caribe",
+    "rgb": {
+      "r": 172,
+      "g": 78,
+      "b": 71
+    },
+    "hex": "#AC4E47",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho Segurança",
+    "rgb": {
+      "r": 165,
+      "g": 71,
+      "b": 67
+    },
+    "hex": "#A54743",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho Vinho",
+    "rgb": {
+      "r": 53,
+      "g": 8,
+      "b": 2
+    },
+    "hex": "#350802",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verão Intenso",
+    "rgb": {
+      "r": 237,
+      "g": 120,
+      "b": 76
+    },
+    "hex": "#ED784C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Violeta",
+    "rgb": {
+      "r": 153,
+      "g": 117,
+      "b": 171
+    },
+    "hex": "#9975AB",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Xavante",
+    "rgb": {
+      "r": 115,
+      "g": 133,
+      "b": 112
+    },
+    "hex": "#738570",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Xavante 2",
+    "rgb": {
+      "r": 254,
+      "g": 246,
+      "b": 199
+    },
+    "hex": "#FEF6C7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Zarcão",
+    "rgb": {
+      "r": 161,
+      "g": 103,
+      "b": 40
+    },
+    "hex": "#A16728",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  }
+]

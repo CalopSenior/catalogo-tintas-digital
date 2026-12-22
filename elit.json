@@ -6,7 +6,11 @@
       "g": 250,
       "b": 250
     },
-    "hex": "#FAFAFA"
+    "hex": "#FAFAFA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Gelo",
@@ -15,7 +19,11 @@
       "g": 234,
       "b": 234
     },
-    "hex": "#EAEAEA"
+    "hex": "#EAEAEA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Areia",
@@ -24,7 +32,11 @@
       "g": 209,
       "b": 196
     },
-    "hex": "#DCD1C4"
+    "hex": "#DCD1C4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Camurça",
@@ -33,7 +45,11 @@
       "g": 138,
       "b": 107
     },
-    "hex": "#A68A6B"
+    "hex": "#A68A6B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Cinza Claro",
@@ -42,7 +58,11 @@
       "g": 211,
       "b": 211
     },
-    "hex": "#D3D3D3"
+    "hex": "#D3D3D3",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Cinza Escuro",
@@ -51,7 +71,11 @@
       "g": 169,
       "b": 169
     },
-    "hex": "#A9A9A9"
+    "hex": "#A9A9A9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Preto",
@@ -60,7 +84,11 @@
       "g": 0,
       "b": 0
     },
-    "hex": "#000000"
+    "hex": "#000000",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Crômio",
@@ -69,7 +97,11 @@
       "g": 185,
       "b": 185
     },
-    "hex": "#B9B9B9"
+    "hex": "#B9B9B9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Terracota",
@@ -78,7 +110,11 @@
       "g": 114,
       "b": 91
     },
-    "hex": "#E2725B"
+    "hex": "#E2725B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Algodão Egípcio",
@@ -87,7 +123,11 @@
       "g": 245,
       "b": 220
     },
-    "hex": "#F5F5DC"
+    "hex": "#F5F5DC",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Concreto",
@@ -96,7 +136,11 @@
       "g": 165,
       "b": 166
     },
-    "hex": "#95A5A6"
+    "hex": "#95A5A6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Marfim",
@@ -105,7 +149,11 @@
       "g": 255,
       "b": 240
     },
-    "hex": "#FFFFF0"
+    "hex": "#FFFFF0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Cinza Elefante",
@@ -114,7 +162,11 @@
       "g": 128,
       "b": 128
     },
-    "hex": "#808080"
+    "hex": "#808080",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Palha",
@@ -123,7 +175,11 @@
       "g": 217,
       "b": 197
     },
-    "hex": "#E4D9C5"
+    "hex": "#E4D9C5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Papel Picado",
@@ -132,7 +188,11 @@
       "g": 224,
       "b": 216
     },
-    "hex": "#E5E0D8"
+    "hex": "#E5E0D8",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Pérola",
@@ -141,7 +201,11 @@
       "g": 224,
       "b": 200
     },
-    "hex": "#EAE0C8"
+    "hex": "#EAE0C8",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Pêssego",
@@ -150,7 +214,11 @@
       "g": 229,
       "b": 180
     },
-    "hex": "#FFE5B4"
+    "hex": "#FFE5B4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Mostarda",
@@ -159,7 +227,11 @@
       "g": 219,
       "b": 88
     },
-    "hex": "#FFDB58"
+    "hex": "#FFDB58",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Mel",
@@ -168,7 +240,11 @@
       "g": 162,
       "b": 33
     },
-    "hex": "#EAA221"
+    "hex": "#EAA221",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Amarelo Canário",
@@ -177,7 +253,11 @@
       "g": 255,
       "b": 153
     },
-    "hex": "#FFFF99"
+    "hex": "#FFFF99",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Girassol",
@@ -186,7 +266,11 @@
       "g": 196,
       "b": 15
     },
-    "hex": "#F1C40F"
+    "hex": "#F1C40F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Vermelho Cardinal",
@@ -195,7 +279,11 @@
       "g": 30,
       "b": 58
     },
-    "hex": "#C41E3A"
+    "hex": "#C41E3A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Pedra Esculpida",
@@ -204,7 +292,11 @@
       "g": 178,
       "b": 163
     },
-    "hex": "#C2B2A3"
+    "hex": "#C2B2A3",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Colar de Prata",
@@ -213,7 +305,11 @@
       "g": 193,
       "b": 194
     },
-    "hex": "#BFC1C2"
+    "hex": "#BFC1C2",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Cinza Calacata",
@@ -222,7 +318,11 @@
       "g": 233,
       "b": 235
     },
-    "hex": "#E8E9EB"
+    "hex": "#E8E9EB",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Acqua",
@@ -231,7 +331,11 @@
       "g": 255,
       "b": 255
     },
-    "hex": "#00FFFF"
+    "hex": "#00FFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Verde Limão",
@@ -240,7 +344,11 @@
       "g": 205,
       "b": 50
     },
-    "hex": "#32CD32"
+    "hex": "#32CD32",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Verde Primavera",
@@ -249,7 +357,11 @@
       "g": 255,
       "b": 127
     },
-    "hex": "#00FF7F"
+    "hex": "#00FF7F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Verde Piscina",
@@ -258,7 +370,11 @@
       "g": 238,
       "b": 198
     },
-    "hex": "#76EEC6"
+    "hex": "#76EEC6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Pedra Azul",
@@ -267,7 +383,11 @@
       "g": 158,
       "b": 160
     },
-    "hex": "#5F9EA0"
+    "hex": "#5F9EA0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Pacífico",
@@ -276,7 +396,11 @@
       "g": 169,
       "b": 201
     },
-    "hex": "#1CA9C9"
+    "hex": "#1CA9C9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Verde Kiwi",
@@ -285,7 +409,11 @@
       "g": 229,
       "b": 63
     },
-    "hex": "#8EE53F"
+    "hex": "#8EE53F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Azul Céu",
@@ -294,7 +422,11 @@
       "g": 206,
       "b": 235
     },
-    "hex": "#87CEEB"
+    "hex": "#87CEEB",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Amarelo Frevo",
@@ -303,7 +435,11 @@
       "g": 202,
       "b": 22
     },
-    "hex": "#F4CA16"
+    "hex": "#F4CA16",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Vanilla",
@@ -312,7 +448,11 @@
       "g": 229,
       "b": 171
     },
-    "hex": "#F3E5AB"
+    "hex": "#F3E5AB",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Cenoura",
@@ -321,7 +461,11 @@
       "g": 145,
       "b": 33
     },
-    "hex": "#ED9121"
+    "hex": "#ED9121",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Vermelho Flamingo",
@@ -330,7 +474,11 @@
       "g": 142,
       "b": 172
     },
-    "hex": "#FC8EAC"
+    "hex": "#FC8EAC",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Rosa Pétala",
@@ -339,7 +487,11 @@
       "g": 182,
       "b": 193
     },
-    "hex": "#FFB6C1"
+    "hex": "#FFB6C1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Lilás",
@@ -348,7 +500,11 @@
       "g": 162,
       "b": 200
     },
-    "hex": "#C8A2C8"
+    "hex": "#C8A2C8",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Azul Laguna",
@@ -357,7 +513,11 @@
       "g": 125,
       "b": 140
     },
-    "hex": "#007D8C"
+    "hex": "#007D8C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Verde Abacate",
@@ -366,7 +526,11 @@
       "g": 130,
       "b": 3
     },
-    "hex": "#568203"
+    "hex": "#568203",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Oceano",
@@ -375,7 +539,11 @@
       "g": 105,
       "b": 148
     },
-    "hex": "#006994"
+    "hex": "#006994",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Platina",
@@ -384,7 +552,11 @@
       "g": 228,
       "b": 226
     },
-    "hex": "#E5E4E2"
+    "hex": "#E5E4E2",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Tabaco",
@@ -393,7 +565,11 @@
       "g": 66,
       "b": 20
     },
-    "hex": "#704214"
+    "hex": "#704214",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Azul Del Rey",
@@ -402,7 +578,11 @@
       "g": 51,
       "b": 102
     },
-    "hex": "#003366"
+    "hex": "#003366",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Amarelo Ouro",
@@ -411,7 +591,11 @@
       "g": 215,
       "b": 0
     },
-    "hex": "#FFD700"
+    "hex": "#FFD700",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Cinza Médio",
@@ -420,7 +604,11 @@
       "g": 160,
       "b": 160
     },
-    "hex": "#A0A0A0"
+    "hex": "#A0A0A0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Cerâmica",
@@ -429,7 +617,11 @@
       "g": 34,
       "b": 34
     },
-    "hex": "#B22222"
+    "hex": "#B22222",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Conhaque",
@@ -438,7 +630,11 @@
       "g": 105,
       "b": 30
     },
-    "hex": "#D2691E"
+    "hex": "#D2691E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Colorado",
@@ -447,7 +643,11 @@
       "g": 85,
       "b": 0
     },
-    "hex": "#CC5500"
+    "hex": "#CC5500",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Azul Celeste",
@@ -456,7 +656,11 @@
       "g": 191,
       "b": 255
     },
-    "hex": "#00BFFF"
+    "hex": "#00BFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Azul França",
@@ -465,7 +669,11 @@
       "g": 140,
       "b": 231
     },
-    "hex": "#318CE7"
+    "hex": "#318CE7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Verde Folha",
@@ -474,7 +682,11 @@
       "g": 139,
       "b": 34
     },
-    "hex": "#228B22"
+    "hex": "#228B22",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Alumínio",
@@ -483,7 +695,11 @@
       "g": 132,
       "b": 130
     },
-    "hex": "#848482"
+    "hex": "#848482",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   },
   {
     "nome": "Amarelo Segurança",
@@ -492,6 +708,10 @@
       "g": 191,
       "b": 0
     },
-    "hex": "#FFBF00"
+    "hex": "#FFBF00",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
   }
 ]

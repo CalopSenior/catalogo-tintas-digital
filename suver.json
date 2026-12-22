@@ -1,0 +1,704 @@
+[
+  {
+    "nome": "Amarelo Canário",
+    "rgb": {
+      "r": 252,
+      "g": 233,
+      "b": 138
+    },
+    "hex": "#FCE98A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Ouro",
+    "rgb": {
+      "r": 237,
+      "g": 198,
+      "b": 42
+    },
+    "hex": "#EDC62A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Amarelo Segurança",
+    "rgb": {
+      "r": 237,
+      "g": 198,
+      "b": 42
+    },
+    "hex": "#EDC62A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Areia",
+    "rgb": {
+      "r": 222,
+      "g": 190,
+      "b": 160
+    },
+    "hex": "#DEBEA0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Areia 2",
+    "rgb": {
+      "r": 242,
+      "g": 229,
+      "b": 197
+    },
+    "hex": "#F2E5C5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul",
+    "rgb": {
+      "r": 19,
+      "g": 75,
+      "b": 150
+    },
+    "hex": "#134B96",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Anil",
+    "rgb": {
+      "r": 205,
+      "g": 235,
+      "b": 245
+    },
+    "hex": "#CDEBF5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Céu",
+    "rgb": {
+      "r": 80,
+      "g": 187,
+      "b": 233
+    },
+    "hex": "#50BBE9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul Del Rey",
+    "rgb": {
+      "r": 21,
+      "g": 8,
+      "b": 105
+    },
+    "hex": "#150869",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Azul França",
+    "rgb": {
+      "r": 12,
+      "g": 100,
+      "b": 201
+    },
+    "hex": "#0C64C9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Branco",
+    "rgb": {
+      "r": 244,
+      "g": 244,
+      "b": 244
+    },
+    "hex": "#F4F4F4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Camurça",
+    "rgb": {
+      "r": 200,
+      "g": 173,
+      "b": 148
+    },
+    "hex": "#C8AD94",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Camurça 2",
+    "rgb": {
+      "r": 201,
+      "g": 184,
+      "b": 164
+    },
+    "hex": "#C9B8A4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cerâmica",
+    "rgb": {
+      "r": 195,
+      "g": 87,
+      "b": 62
+    },
+    "hex": "#C3573E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Chumbo",
+    "rgb": {
+      "r": 84,
+      "g": 84,
+      "b": 84
+    },
+    "hex": "#545454",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Chumbo 2",
+    "rgb": {
+      "r": 92,
+      "g": 92,
+      "b": 92
+    },
+    "hex": "#5C5C5C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cimento Queimado",
+    "rgb": {
+      "r": 102,
+      "g": 102,
+      "b": 102
+    },
+    "hex": "#666666",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Escuro",
+    "rgb": {
+      "r": 89,
+      "g": 89,
+      "b": 89
+    },
+    "hex": "#595959",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Cinza Médio",
+    "rgb": {
+      "r": 132,
+      "g": 134,
+      "b": 136
+    },
+    "hex": "#848688",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Concreto",
+    "rgb": {
+      "r": 116,
+      "g": 114,
+      "b": 77
+    },
+    "hex": "#74724D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Conhaque",
+    "rgb": {
+      "r": 158,
+      "g": 81,
+      "b": 46
+    },
+    "hex": "#9E512E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Elefante",
+    "rgb": {
+      "r": 181,
+      "g": 181,
+      "b": 181
+    },
+    "hex": "#B5B5B5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Flamingo",
+    "rgb": {
+      "r": 252,
+      "g": 215,
+      "b": 206
+    },
+    "hex": "#FCD7CE",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Gelo",
+    "rgb": {
+      "r": 226,
+      "g": 226,
+      "b": 226
+    },
+    "hex": "#E2E2E2",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Gelo 2",
+    "rgb": {
+      "r": 229,
+      "g": 228,
+      "b": 222
+    },
+    "hex": "#E5E4DE",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Gelo 3",
+    "rgb": {
+      "r": 234,
+      "g": 234,
+      "b": 234
+    },
+    "hex": "#EAEAEA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Grafite",
+    "rgb": {
+      "r": 72,
+      "g": 77,
+      "b": 96
+    },
+    "hex": "#484D60",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Laranja",
+    "rgb": {
+      "r": 242,
+      "g": 105,
+      "b": 35
+    },
+    "hex": "#F26923",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Lilás",
+    "rgb": {
+      "r": 169,
+      "g": 167,
+      "b": 247
+    },
+    "hex": "#A9A7F7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marfim",
+    "rgb": {
+      "r": 255,
+      "g": 246,
+      "b": 210
+    },
+    "hex": "#FFF6D2",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Marrom",
+    "rgb": {
+      "r": 133,
+      "g": 83,
+      "b": 58
+    },
+    "hex": "#85533A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Medieval",
+    "rgb": {
+      "r": 184,
+      "g": 189,
+      "b": 183
+    },
+    "hex": "#B8BDB7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Neve",
+    "rgb": {
+      "r": 244,
+      "g": 244,
+      "b": 244
+    },
+    "hex": "#F4F4F4",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Neve 2",
+    "rgb": {
+      "r": 249,
+      "g": 249,
+      "b": 249
+    },
+    "hex": "#F9F9F9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Névoa",
+    "rgb": {
+      "r": 216,
+      "g": 221,
+      "b": 214
+    },
+    "hex": "#D8DDD6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Palha",
+    "rgb": {
+      "r": 244,
+      "g": 233,
+      "b": 201
+    },
+    "hex": "#F4E9C9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Platina",
+    "rgb": {
+      "r": 148,
+      "g": 148,
+      "b": 148
+    },
+    "hex": "#949494",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Platina 2",
+    "rgb": {
+      "r": 183,
+      "g": 183,
+      "b": 183
+    },
+    "hex": "#B7B7B7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Preto",
+    "rgb": {
+      "r": 35,
+      "g": 35,
+      "b": 35
+    },
+    "hex": "#232323",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pérola",
+    "rgb": {
+      "r": 254,
+      "g": 239,
+      "b": 210
+    },
+    "hex": "#FEEFD2",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Pêssego",
+    "rgb": {
+      "r": 252,
+      "g": 226,
+      "b": 199
+    },
+    "hex": "#FCE2C7",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Rosa",
+    "rgb": {
+      "r": 253,
+      "g": 145,
+      "b": 163
+    },
+    "hex": "#FD91A3",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Tabaco",
+    "rgb": {
+      "r": 105,
+      "g": 54,
+      "b": 28
+    },
+    "hex": "#69361C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Titânio",
+    "rgb": {
+      "r": 137,
+      "g": 143,
+      "b": 143
+    },
+    "hex": "#898F8F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Uva",
+    "rgb": {
+      "r": 109,
+      "g": 70,
+      "b": 133
+    },
+    "hex": "#6D4685",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde",
+    "rgb": {
+      "r": 75,
+      "g": 132,
+      "b": 105
+    },
+    "hex": "#4B8469",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Folha",
+    "rgb": {
+      "r": 37,
+      "g": 117,
+      "b": 1
+    },
+    "hex": "#257501",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Kiwi",
+    "rgb": {
+      "r": 194,
+      "g": 223,
+      "b": 169
+    },
+    "hex": "#C2DFA9",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Verde Samambaia",
+    "rgb": {
+      "r": 139,
+      "g": 204,
+      "b": 170
+    },
+    "hex": "#8BCCAA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho",
+    "rgb": {
+      "r": 229,
+      "g": 18,
+      "b": 18
+    },
+    "hex": "#E51212",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho Chassi",
+    "rgb": {
+      "r": 88,
+      "g": 2,
+      "b": 3
+    },
+    "hex": "#580203",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Vermelho Segurança",
+    "rgb": {
+      "r": 198,
+      "g": 10,
+      "b": 10
+    },
+    "hex": "#C60A0A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Véu",
+    "rgb": {
+      "r": 221,
+      "g": 221,
+      "b": 221
+    },
+    "hex": "#DDDDDD",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "Ônix",
+    "rgb": {
+      "r": 70,
+      "g": 83,
+      "b": 100
+    },
+    "hex": "#465364",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  }
+]
