@@ -1,0 +1,6 @@
+[
+  { "id": "kolimar", "label": "Kolimar", "grupo": "referencia", "garantido": false, "formato": "cod-nome" },
+  { "id": "anjo", "label": "Anjo", "grupo": "referencia", "garantido": false, "formato": "nome-codigo" },
+  { "id": "hidracor", "label": "Hidracor", "grupo": "referencia", "garantido": false, "formato": "so-nome" },
+  { "id": "suver", "label": "Suver", "grupo": "referencia", "garantido": false, "formato": "so-nome" }
+]
