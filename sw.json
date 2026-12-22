@@ -25942,7 +25942,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Alumínio",
+    "nome": "CP001 - Alumínio",
     "rgb": {
       "r": 190,
       "g": 193,
@@ -25955,7 +25955,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Amarelo",
+    "nome": "CP002 - Amarelo",
     "rgb": {
       "r": 191,
       "g": 133,
@@ -25968,7 +25968,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Amarelo 2",
+    "nome": "CP003 - Amarelo 2",
     "rgb": {
       "r": 254,
       "g": 203,
@@ -25981,7 +25981,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Amarelo 3",
+    "nome": "CP004 - Amarelo 3",
     "rgb": {
       "r": 255,
       "g": 200,
@@ -25994,7 +25994,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Amarelo Canário",
+    "nome": "CP005 - Amarelo Canário",
     "rgb": {
       "r": 251,
       "g": 214,
@@ -26007,7 +26007,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Amarelo Demarcação",
+    "nome": "CP006 - Amarelo Demarcação",
     "rgb": {
       "r": 234,
       "g": 174,
@@ -26020,7 +26020,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Amarelo Ouro",
+    "nome": "CP007 - Amarelo Ouro",
     "rgb": {
       "r": 248,
       "g": 172,
@@ -26033,7 +26033,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Amarelo Sol",
+    "nome": "CP008 - Amarelo Sol",
     "rgb": {
       "r": 242,
       "g": 175,
@@ -26046,7 +26046,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Areia",
+    "nome": "CP009 - Areia",
     "rgb": {
       "r": 210,
       "g": 183,
@@ -26059,7 +26059,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul",
+    "nome": "CP010 - Azul",
     "rgb": {
       "r": 1,
       "g": 96,
@@ -26072,7 +26072,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul Celeste",
+    "nome": "CP011 - Azul Celeste",
     "rgb": {
       "r": 132,
       "g": 180,
@@ -26085,7 +26085,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul Céu",
+    "nome": "CP012 - Azul Céu",
     "rgb": {
       "r": 139,
       "g": 196,
@@ -26098,7 +26098,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul Del Rey",
+    "nome": "CP013 - Azul Del Rey",
     "rgb": {
       "r": 40,
       "g": 74,
@@ -26111,7 +26111,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul França",
+    "nome": "CP014 - Azul França",
     "rgb": {
       "r": 1,
       "g": 80,
@@ -26124,7 +26124,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul Oceano",
+    "nome": "CP015 - Azul Oceano",
     "rgb": {
       "r": 1,
       "g": 146,
@@ -26137,7 +26137,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul Sereno",
+    "nome": "CP016 - Azul Sereno",
     "rgb": {
       "r": 183,
       "g": 223,
@@ -26150,7 +26150,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Azul Índigo",
+    "nome": "CP017 - Azul Índigo",
     "rgb": {
       "r": 78,
       "g": 115,
@@ -26163,7 +26163,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Barulho de Chuva",
+    "nome": "CP018 - Barulho de Chuva",
     "rgb": {
       "r": 226,
       "g": 222,
@@ -26176,7 +26176,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Bianco Sereno",
+    "nome": "CP019 - Bianco Sereno",
     "rgb": {
       "r": 240,
       "g": 234,
@@ -26189,7 +26189,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Branco",
+    "nome": "CP020 - Branco",
     "rgb": {
       "r": 255,
       "g": 255,
@@ -26202,7 +26202,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Branco Gelo",
+    "nome": "CP021 - Branco Gelo",
     "rgb": {
       "r": 224,
       "g": 224,
@@ -26215,7 +26215,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Brisa Celeste",
+    "nome": "CP022 - Brisa Celeste",
     "rgb": {
       "r": 147,
       "g": 213,
@@ -26228,7 +26228,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Camurça",
+    "nome": "CP023 - Camurça",
     "rgb": {
       "r": 190,
       "g": 171,
@@ -26241,7 +26241,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Canela",
+    "nome": "CP024 - Canela",
     "rgb": {
       "r": 182,
       "g": 116,
@@ -26254,7 +26254,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Castor",
+    "nome": "CP025 - Castor",
     "rgb": {
       "r": 165,
       "g": 108,
@@ -26267,7 +26267,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cenoura",
+    "nome": "CP026 - Cenoura",
     "rgb": {
       "r": 247,
       "g": 136,
@@ -26280,7 +26280,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cerâmica",
+    "nome": "CP027 - Cerâmica",
     "rgb": {
       "r": 151,
       "g": 88,
@@ -26293,7 +26293,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cerâmica Ônix",
+    "nome": "CP028 - Cerâmica Ônix",
     "rgb": {
       "r": 153,
       "g": 75,
@@ -26306,7 +26306,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Champagne",
+    "nome": "CP029 - Champagne",
     "rgb": {
       "r": 228,
       "g": 202,
@@ -26319,7 +26319,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza",
+    "nome": "CP030 - Cinza",
     "rgb": {
       "r": 121,
       "g": 121,
@@ -26332,7 +26332,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza Alpes",
+    "nome": "CP031 - Cinza Alpes",
     "rgb": {
       "r": 201,
       "g": 203,
@@ -26345,7 +26345,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza Barbatana",
+    "nome": "CP032 - Cinza Barbatana",
     "rgb": {
       "r": 177,
       "g": 178,
@@ -26358,7 +26358,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza Chumbo",
+    "nome": "CP033 - Cinza Chumbo",
     "rgb": {
       "r": 99,
       "g": 101,
@@ -26371,7 +26371,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza Escuro",
+    "nome": "CP034 - Cinza Escuro",
     "rgb": {
       "r": 68,
       "g": 72,
@@ -26384,7 +26384,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza Médio",
+    "nome": "CP035 - Cinza Médio",
     "rgb": {
       "r": 145,
       "g": 153,
@@ -26397,7 +26397,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza Navalha",
+    "nome": "CP036 - Cinza Navalha",
     "rgb": {
       "r": 126,
       "g": 127,
@@ -26410,7 +26410,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza Urbano",
+    "nome": "CP037 - Cinza Urbano",
     "rgb": {
       "r": 207,
       "g": 201,
@@ -26423,7 +26423,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Cinza201",
+    "nome": "CP038 - Cinza201",
     "rgb": {
       "r": 148,
       "g": 147,
@@ -26436,7 +26436,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Concreto",
+    "nome": "CP039 - Concreto",
     "rgb": {
       "r": 152,
       "g": 143,
@@ -26449,7 +26449,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Elemento Cinza",
+    "nome": "CP040 - Elemento Cinza",
     "rgb": {
       "r": 206,
       "g": 205,
@@ -26462,7 +26462,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Erva Doce",
+    "nome": "CP041 - Erva Doce",
     "rgb": {
       "r": 228,
       "g": 228,
@@ -26475,7 +26475,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Gelo",
+    "nome": "CP042 - Gelo",
     "rgb": {
       "r": 221,
       "g": 220,
@@ -26488,7 +26488,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Grafite Claro",
+    "nome": "CP043 - Grafite Claro",
     "rgb": {
       "r": 97,
       "g": 101,
@@ -26501,7 +26501,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Grafite Escuro",
+    "nome": "CP044 - Grafite Escuro",
     "rgb": {
       "r": 88,
       "g": 88,
@@ -26514,7 +26514,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Imbuia",
+    "nome": "CP045 - Imbuia",
     "rgb": {
       "r": 166,
       "g": 97,
@@ -26527,7 +26527,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Incolor",
+    "nome": "CP046 - Incolor",
     "rgb": {
       "r": 213,
       "g": 152,
@@ -26540,7 +26540,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Ipê",
+    "nome": "CP047 - Ipê",
     "rgb": {
       "r": 105,
       "g": 67,
@@ -26553,7 +26553,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Laranja",
+    "nome": "CP048 - Laranja",
     "rgb": {
       "r": 215,
       "g": 85,
@@ -26566,7 +26566,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Marfim",
+    "nome": "CP049 - Marfim",
     "rgb": {
       "r": 232,
       "g": 217,
@@ -26579,7 +26579,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Marrom",
+    "nome": "CP050 - Marrom",
     "rgb": {
       "r": 134,
       "g": 120,
@@ -26592,7 +26592,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Marrom Barroco",
+    "nome": "CP051 - Marrom Barroco",
     "rgb": {
       "r": 67,
       "g": 39,
@@ -26605,7 +26605,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Marrom Conhaque",
+    "nome": "CP052 - Marrom Conhaque",
     "rgb": {
       "r": 148,
       "g": 102,
@@ -26618,7 +26618,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Mogno",
+    "nome": "CP053 - Mogno",
     "rgb": {
       "r": 153,
       "g": 75,
@@ -26631,7 +26631,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Ocre",
+    "nome": "CP054 - Ocre",
     "rgb": {
       "r": 232,
       "g": 190,
@@ -26644,7 +26644,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Ouro",
+    "nome": "CP055 - Ouro",
     "rgb": {
       "r": 201,
       "g": 158,
@@ -26657,7 +26657,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Palha",
+    "nome": "CP056 - Palha",
     "rgb": {
       "r": 233,
       "g": 220,
@@ -26670,7 +26670,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Platina",
+    "nome": "CP057 - Platina",
     "rgb": {
       "r": 171,
       "g": 176,
@@ -26683,7 +26683,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Preto",
+    "nome": "CP058 - Preto",
     "rgb": {
       "r": 0,
       "g": 0,
@@ -26696,7 +26696,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Pérola",
+    "nome": "CP059 - Pérola",
     "rgb": {
       "r": 242,
       "g": 227,
@@ -26709,7 +26709,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Pêssego",
+    "nome": "CP060 - Pêssego",
     "rgb": {
       "r": 232,
       "g": 190,
@@ -26722,7 +26722,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Tabaco",
+    "nome": "CP061 - Tabaco",
     "rgb": {
       "r": 118,
       "g": 81,
@@ -26735,7 +26735,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Tangerina",
+    "nome": "CP062 - Tangerina",
     "rgb": {
       "r": 213,
       "g": 126,
@@ -26748,7 +26748,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Terracota",
+    "nome": "CP063 - Terracota",
     "rgb": {
       "r": 173,
       "g": 101,
@@ -26761,7 +26761,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Terracota Natural",
+    "nome": "CP064 - Terracota Natural",
     "rgb": {
       "r": 173,
       "g": 101,
@@ -26774,7 +26774,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde",
+    "nome": "CP065 - Verde",
     "rgb": {
       "r": 66,
       "g": 96,
@@ -26787,7 +26787,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Campestre",
+    "nome": "CP066 - Verde Campestre",
     "rgb": {
       "r": 199,
       "g": 205,
@@ -26800,7 +26800,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Colonial",
+    "nome": "CP067 - Verde Colonial",
     "rgb": {
       "r": 42,
       "g": 79,
@@ -26813,7 +26813,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Folha",
+    "nome": "CP068 - Verde Folha",
     "rgb": {
       "r": 36,
       "g": 94,
@@ -26826,7 +26826,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Itacaré",
+    "nome": "CP069 - Verde Itacaré",
     "rgb": {
       "r": 199,
       "g": 205,
@@ -26839,7 +26839,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Jardim",
+    "nome": "CP070 - Verde Jardim",
     "rgb": {
       "r": 157,
       "g": 182,
@@ -26852,7 +26852,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Kiwi",
+    "nome": "CP071 - Verde Kiwi",
     "rgb": {
       "r": 163,
       "g": 180,
@@ -26865,7 +26865,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Limão",
+    "nome": "CP072 - Verde Limão",
     "rgb": {
       "r": 175,
       "g": 185,
@@ -26878,7 +26878,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Palmeira",
+    "nome": "CP073 - Verde Palmeira",
     "rgb": {
       "r": 117,
       "g": 148,
@@ -26891,7 +26891,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Verde Primavera",
+    "nome": "CP074 - Verde Primavera",
     "rgb": {
       "r": 120,
       "g": 141,
@@ -26904,7 +26904,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Vermelho Chassi",
+    "nome": "CP075 - Vermelho Chassi",
     "rgb": {
       "r": 98,
       "g": 47,
@@ -26917,7 +26917,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Vermelho Real",
+    "nome": "CP076 - Vermelho Real",
     "rgb": {
       "r": 198,
       "g": 34,
@@ -26930,7 +26930,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Vermelho Segurança",
+    "nome": "CP077 - Vermelho Segurança",
     "rgb": {
       "r": 164,
       "g": 56,
@@ -26943,7 +26943,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Vermelho Óxido",
+    "nome": "CP078 - Vermelho Óxido",
     "rgb": {
       "r": 131,
       "g": 56,
@@ -26956,7 +26956,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Violeta",
+    "nome": "CP079 - Violeta",
     "rgb": {
       "r": 121,
       "g": 84,
@@ -26969,7 +26969,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 1",
+    "nome": "CP080 - Xadrez 1",
     "rgb": {
       "r": 243,
       "g": 243,
@@ -26982,7 +26982,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 2",
+    "nome": "CP081 - Xadrez 2",
     "rgb": {
       "r": 243,
       "g": 242,
@@ -26995,7 +26995,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 3",
+    "nome": "CP082 - Xadrez 3",
     "rgb": {
       "r": 243,
       "g": 241,
@@ -27008,7 +27008,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 4",
+    "nome": "CP083 - Xadrez 4",
     "rgb": {
       "r": 197,
       "g": 226,
@@ -27021,7 +27021,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 5",
+    "nome": "CP084 - Xadrez 5",
     "rgb": {
       "r": 176,
       "g": 217,
@@ -27034,7 +27034,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 6",
+    "nome": "CP085 - Xadrez 6",
     "rgb": {
       "r": 161,
       "g": 210,
@@ -27047,7 +27047,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 7",
+    "nome": "CP086 - Xadrez 7",
     "rgb": {
       "r": 249,
       "g": 225,
@@ -27060,7 +27060,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 8",
+    "nome": "CP087 - Xadrez 8",
     "rgb": {
       "r": 251,
       "g": 217,
@@ -27073,7 +27073,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 9",
+    "nome": "CP088 - Xadrez 9",
     "rgb": {
       "r": 251,
       "g": 211,
@@ -27086,7 +27086,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 10",
+    "nome": "CP089 - Xadrez 10",
     "rgb": {
       "r": 245,
       "g": 236,
@@ -27099,7 +27099,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 11",
+    "nome": "CP090 - Xadrez 11",
     "rgb": {
       "r": 245,
       "g": 232,
@@ -27112,7 +27112,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 12",
+    "nome": "CP091 - Xadrez 12",
     "rgb": {
       "r": 245,
       "g": 228,
@@ -27125,7 +27125,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 13",
+    "nome": "CP092 - Xadrez 13",
     "rgb": {
       "r": 236,
       "g": 227,
@@ -27138,7 +27138,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 14",
+    "nome": "CP093 - Xadrez 14",
     "rgb": {
       "r": 230,
       "g": 218,
@@ -27151,7 +27151,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 15",
+    "nome": "CP094 - Xadrez 15",
     "rgb": {
       "r": 226,
       "g": 211,
@@ -27164,7 +27164,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 16",
+    "nome": "CP095 - Xadrez 16",
     "rgb": {
       "r": 195,
       "g": 195,
@@ -27177,7 +27177,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 17",
+    "nome": "CP096 - Xadrez 17",
     "rgb": {
       "r": 195,
       "g": 195,
@@ -27190,7 +27190,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 18",
+    "nome": "CP097 - Xadrez 18",
     "rgb": {
       "r": 163,
       "g": 163,
@@ -27203,7 +27203,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 19",
+    "nome": "CP098 - Xadrez 19",
     "rgb": {
       "r": 215,
       "g": 240,
@@ -27216,7 +27216,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 20",
+    "nome": "CP099 - Xadrez 20",
     "rgb": {
       "r": 202,
       "g": 238,
@@ -27229,7 +27229,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 21",
+    "nome": "CP100 - Xadrez 21",
     "rgb": {
       "r": 192,
       "g": 236,
@@ -27242,7 +27242,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 22",
+    "nome": "CP101 - Xadrez 22",
     "rgb": {
       "r": 246,
       "g": 216,
@@ -27255,7 +27255,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 23",
+    "nome": "CP102 - Xadrez 23",
     "rgb": {
       "r": 246,
       "g": 204,
@@ -27268,7 +27268,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 24",
+    "nome": "CP103 - Xadrez 24",
     "rgb": {
       "r": 245,
       "g": 195,
@@ -27281,7 +27281,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 25",
+    "nome": "CP104 - Xadrez 25",
     "rgb": {
       "r": 240,
       "g": 234,
@@ -27294,7 +27294,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 26",
+    "nome": "CP105 - Xadrez 26",
     "rgb": {
       "r": 237,
       "g": 227,
@@ -27307,7 +27307,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 27",
+    "nome": "CP106 - Xadrez 27",
     "rgb": {
       "r": 234,
       "g": 222,
@@ -27320,7 +27320,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 28",
+    "nome": "CP107 - Xadrez 28",
     "rgb": {
       "r": 246,
       "g": 190,
@@ -27333,7 +27333,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 29",
+    "nome": "CP108 - Xadrez 29",
     "rgb": {
       "r": 248,
       "g": 202,
@@ -27346,7 +27346,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 30",
+    "nome": "CP109 - Xadrez 30",
     "rgb": {
       "r": 224,
       "g": 203,
@@ -27359,7 +27359,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 31",
+    "nome": "CP110 - Xadrez 31",
     "rgb": {
       "r": 225,
       "g": 206,
@@ -27372,7 +27372,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 32",
+    "nome": "CP111 - Xadrez 32",
     "rgb": {
       "r": 204,
       "g": 193,
@@ -27385,7 +27385,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 33",
+    "nome": "CP112 - Xadrez 33",
     "rgb": {
       "r": 212,
       "g": 206,
@@ -27398,7 +27398,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 34",
+    "nome": "CP113 - Xadrez 34",
     "rgb": {
       "r": 216,
       "g": 209,
@@ -27411,7 +27411,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 35",
+    "nome": "CP114 - Xadrez 35",
     "rgb": {
       "r": 206,
       "g": 201,
@@ -27424,7 +27424,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 36",
+    "nome": "CP115 - Xadrez 36",
     "rgb": {
       "r": 209,
       "g": 203,
@@ -27437,7 +27437,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 37",
+    "nome": "CP116 - Xadrez 37",
     "rgb": {
       "r": 212,
       "g": 210,
@@ -27450,7 +27450,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 38",
+    "nome": "CP117 - Xadrez 38",
     "rgb": {
       "r": 195,
       "g": 197,
@@ -27463,7 +27463,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 39",
+    "nome": "CP118 - Xadrez 39",
     "rgb": {
       "r": 199,
       "g": 202,
@@ -27476,7 +27476,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 40",
+    "nome": "CP119 - Xadrez 40",
     "rgb": {
       "r": 179,
       "g": 186,
@@ -27489,7 +27489,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 41",
+    "nome": "CP120 - Xadrez 41",
     "rgb": {
       "r": 195,
       "g": 195,
@@ -27502,7 +27502,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 42",
+    "nome": "CP121 - Xadrez 42",
     "rgb": {
       "r": 186,
       "g": 191,
@@ -27515,7 +27515,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 43",
+    "nome": "CP122 - Xadrez 43",
     "rgb": {
       "r": 218,
       "g": 222,
@@ -27528,7 +27528,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 44",
+    "nome": "CP123 - Xadrez 44",
     "rgb": {
       "r": 218,
       "g": 212,
@@ -27541,7 +27541,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 45",
+    "nome": "CP124 - Xadrez 45",
     "rgb": {
       "r": 217,
       "g": 208,
@@ -27554,7 +27554,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 46",
+    "nome": "CP125 - Xadrez 46",
     "rgb": {
       "r": 206,
       "g": 183,
@@ -27567,7 +27567,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 47",
+    "nome": "CP126 - Xadrez 47",
     "rgb": {
       "r": 204,
       "g": 182,
@@ -27580,7 +27580,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 48",
+    "nome": "CP127 - Xadrez 48",
     "rgb": {
       "r": 244,
       "g": 232,
@@ -27593,7 +27593,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 49",
+    "nome": "CP128 - Xadrez 49",
     "rgb": {
       "r": 244,
       "g": 232,
@@ -27606,7 +27606,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 50",
+    "nome": "CP129 - Xadrez 50",
     "rgb": {
       "r": 244,
       "g": 238,
@@ -27619,7 +27619,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 51",
+    "nome": "CP130 - Xadrez 51",
     "rgb": {
       "r": 199,
       "g": 224,
@@ -27632,7 +27632,7 @@
     "espectro": null
   },
   {
-    "nome": "CP - Xadrez 52",
+    "nome": "CP131 - Xadrez 52",
     "rgb": {
       "r": 182,
       "g": 201,

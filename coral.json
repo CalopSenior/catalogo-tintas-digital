@@ -28158,19 +28158,6 @@
     "espectro": null
   },
   {
-    "nome": "Ocre - RM801",
-    "rgb": {
-      "r": 215,
-      "g": 162,
-      "b": 97
-    },
-    "hex": "#D7A261",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "Marrom - RM802",
     "rgb": {
       "r": 75,
@@ -28230,19 +28217,6 @@
       "b": 139
     },
     "hex": "#E2BE8B",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Ocre Colonial - RM818",
-    "rgb": {
-      "r": 215,
-      "g": 162,
-      "b": 97
-    },
-    "hex": "#D7A261",
     "lab": null,
     "lrv": null,
     "ncs": null,
