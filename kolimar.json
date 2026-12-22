@@ -1,0 +1,1744 @@
+[
+  {
+    "nome": "PRM-A01 - Branco Neve",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A02 - Branco Gelo",
+    "rgb": {
+      "r": 230,
+      "g": 230,
+      "b": 230
+    },
+    "hex": "#E6E6E6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A03 - Flamingo",
+    "rgb": {
+      "r": 219,
+      "g": 155,
+      "b": 101
+    },
+    "hex": "#DB9B65",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A04 - Amarelo",
+    "rgb": {
+      "r": 255,
+      "g": 208,
+      "b": 49
+    },
+    "hex": "#FFD031",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A05 - Camurça",
+    "rgb": {
+      "r": 173,
+      "g": 144,
+      "b": 99
+    },
+    "hex": "#AD9063",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A06 - Palha",
+    "rgb": {
+      "r": 220,
+      "g": 211,
+      "b": 177
+    },
+    "hex": "#DCD3B1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A07 - Marfim",
+    "rgb": {
+      "r": 230,
+      "g": 207,
+      "b": 153
+    },
+    "hex": "#E6CF99",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A08 - Pêssego",
+    "rgb": {
+      "r": 226,
+      "g": 190,
+      "b": 140
+    },
+    "hex": "#E2BE8C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A09 - Azul Ártico",
+    "rgb": {
+      "r": 168,
+      "g": 198,
+      "b": 209
+    },
+    "hex": "#A8C6D1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A10 - Verde Acqua",
+    "rgb": {
+      "r": 198,
+      "g": 204,
+      "b": 190
+    },
+    "hex": "#C6CCBE",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A11 - Verde Bandeira",
+    "rgb": {
+      "r": 65,
+      "g": 104,
+      "b": 83
+    },
+    "hex": "#416853",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A12 - Azul Bandeira",
+    "rgb": {
+      "r": 41,
+      "g": 79,
+      "b": 116
+    },
+    "hex": "#294F74",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A13 - Amarelo Bandeira",
+    "rgb": {
+      "r": 255,
+      "g": 212,
+      "b": 0
+    },
+    "hex": "#FFD400",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A14 - Concreto",
+    "rgb": {
+      "r": 145,
+      "g": 127,
+      "b": 112
+    },
+    "hex": "#917F70",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A15 - Cinza Arpoador",
+    "rgb": {
+      "r": 151,
+      "g": 153,
+      "b": 154
+    },
+    "hex": "#97999A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A16 - Pérola",
+    "rgb": {
+      "r": 220,
+      "g": 201,
+      "b": 158
+    },
+    "hex": "#DCC99E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A17 - Amarelo Búzios",
+    "rgb": {
+      "r": 254,
+      "g": 199,
+      "b": 77
+    },
+    "hex": "#FEC74D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A18 - Verde Limão",
+    "rgb": {
+      "r": 125,
+      "g": 161,
+      "b": 100
+    },
+    "hex": "#7DA164",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A19 - Azul Neon",
+    "rgb": {
+      "r": 70,
+      "g": 89,
+      "b": 145
+    },
+    "hex": "#465991",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A20 - Terracota",
+    "rgb": {
+      "r": 148,
+      "g": 59,
+      "b": 45
+    },
+    "hex": "#943B2D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A21 - Laranja",
+    "rgb": {
+      "r": 215,
+      "g": 109,
+      "b": 69
+    },
+    "hex": "#D76D45",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A22 - Azul Paraty",
+    "rgb": {
+      "r": 0,
+      "g": 177,
+      "b": 173
+    },
+    "hex": "#00B1AD",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A23 - Rosa Orquídea",
+    "rgb": {
+      "r": 196,
+      "g": 48,
+      "b": 56
+    },
+    "hex": "#C43038",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A24 - Lilás",
+    "rgb": {
+      "r": 171,
+      "g": 124,
+      "b": 170
+    },
+    "hex": "#AB7CAA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A25 - Verde Kwi",
+    "rgb": {
+      "r": 146,
+      "g": 153,
+      "b": 97
+    },
+    "hex": "#929961",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A26 - Azul Urca",
+    "rgb": {
+      "r": 0,
+      "g": 97,
+      "b": 93
+    },
+    "hex": "#00615D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A27 - Verde Relva",
+    "rgb": {
+      "r": 149,
+      "g": 206,
+      "b": 144
+    },
+    "hex": "#95CE90",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PRM-A28 - Azul Mar",
+    "rgb": {
+      "r": 111,
+      "g": 154,
+      "b": 208
+    },
+    "hex": "#6F9AD0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A01 - Branco Neve",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A02 - Branco Gelo",
+    "rgb": {
+      "r": 230,
+      "g": 230,
+      "b": 230
+    },
+    "hex": "#E6E6E6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A03 - Flamingo",
+    "rgb": {
+      "r": 219,
+      "g": 155,
+      "b": 101
+    },
+    "hex": "#DB9B65",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A04 - Amarelo",
+    "rgb": {
+      "r": 255,
+      "g": 208,
+      "b": 49
+    },
+    "hex": "#FFD031",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A05 - Camurça",
+    "rgb": {
+      "r": 173,
+      "g": 144,
+      "b": 99
+    },
+    "hex": "#AD9063",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A06 - Palha",
+    "rgb": {
+      "r": 220,
+      "g": 211,
+      "b": 177
+    },
+    "hex": "#DCD3B1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A07 - Marfim",
+    "rgb": {
+      "r": 230,
+      "g": 207,
+      "b": 153
+    },
+    "hex": "#E6CF99",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A08 - Pêssego",
+    "rgb": {
+      "r": 226,
+      "g": 190,
+      "b": 140
+    },
+    "hex": "#E2BE8C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A09 - Azul Ártico",
+    "rgb": {
+      "r": 168,
+      "g": 198,
+      "b": 209
+    },
+    "hex": "#A8C6D1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A10 - Verde Acqua",
+    "rgb": {
+      "r": 198,
+      "g": 204,
+      "b": 190
+    },
+    "hex": "#C6CCBE",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A11 - Verde Bandeira",
+    "rgb": {
+      "r": 65,
+      "g": 104,
+      "b": 83
+    },
+    "hex": "#416853",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A12 - Azul Bandeira",
+    "rgb": {
+      "r": 41,
+      "g": 79,
+      "b": 116
+    },
+    "hex": "#294F74",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A13 - Amarelo Bandeira",
+    "rgb": {
+      "r": 255,
+      "g": 212,
+      "b": 0
+    },
+    "hex": "#FFD400",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A14 - Concreto",
+    "rgb": {
+      "r": 145,
+      "g": 127,
+      "b": 112
+    },
+    "hex": "#917F70",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A15 - Cinza Arpoador",
+    "rgb": {
+      "r": 151,
+      "g": 153,
+      "b": 154
+    },
+    "hex": "#97999A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A16 - Pérola",
+    "rgb": {
+      "r": 220,
+      "g": 201,
+      "b": 158
+    },
+    "hex": "#DCC99E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A17 - Amarelo Búzios",
+    "rgb": {
+      "r": 254,
+      "g": 199,
+      "b": 77
+    },
+    "hex": "#FEC74D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A18 - Verde Limão",
+    "rgb": {
+      "r": 125,
+      "g": 161,
+      "b": 100
+    },
+    "hex": "#7DA164",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A19 - Azul Neon",
+    "rgb": {
+      "r": 70,
+      "g": 89,
+      "b": 145
+    },
+    "hex": "#465991",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A20 - Terracota",
+    "rgb": {
+      "r": 148,
+      "g": 59,
+      "b": 45
+    },
+    "hex": "#943B2D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A21 - Laranja",
+    "rgb": {
+      "r": 215,
+      "g": 109,
+      "b": 69
+    },
+    "hex": "#D76D45",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A22 - Azul Paraty",
+    "rgb": {
+      "r": 0,
+      "g": 177,
+      "b": 173
+    },
+    "hex": "#00B1AD",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A23 - Rosa Orquídea",
+    "rgb": {
+      "r": 196,
+      "g": 48,
+      "b": 56
+    },
+    "hex": "#C43038",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A24 - Lilás",
+    "rgb": {
+      "r": 171,
+      "g": 124,
+      "b": 170
+    },
+    "hex": "#AB7CAA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A26 - Verde Kiwi",
+    "rgb": {
+      "r": 146,
+      "g": 153,
+      "b": 97
+    },
+    "hex": "#929961",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A27 - Azul Urca",
+    "rgb": {
+      "r": 0,
+      "g": 97,
+      "b": 93
+    },
+    "hex": "#00615D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A28 - Verde Relva",
+    "rgb": {
+      "r": 149,
+      "g": 206,
+      "b": 144
+    },
+    "hex": "#95CE90",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "STD-A29 - Azul Mar",
+    "rgb": {
+      "r": 111,
+      "g": 154,
+      "b": 208
+    },
+    "hex": "#6F9AD0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E01 - Branco Neve",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E02 - Branco Gelo",
+    "rgb": {
+      "r": 230,
+      "g": 230,
+      "b": 230
+    },
+    "hex": "#E6E6E6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E03 - Amarelo Búzios",
+    "rgb": {
+      "r": 255,
+      "g": 174,
+      "b": 0
+    },
+    "hex": "#FFAE00",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E04 - Amarelo",
+    "rgb": {
+      "r": 235,
+      "g": 196,
+      "b": 89
+    },
+    "hex": "#EBC459",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E05 - Camurça",
+    "rgb": {
+      "r": 152,
+      "g": 135,
+      "b": 107
+    },
+    "hex": "#98876B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E06 - Palha",
+    "rgb": {
+      "r": 220,
+      "g": 211,
+      "b": 177
+    },
+    "hex": "#DCD3B1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E07 - Marfim",
+    "rgb": {
+      "r": 230,
+      "g": 207,
+      "b": 153
+    },
+    "hex": "#E6CF99",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E08 - Pêssego",
+    "rgb": {
+      "r": 226,
+      "g": 190,
+      "b": 140
+    },
+    "hex": "#E2BE8C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E09 - Azul Ártico",
+    "rgb": {
+      "r": 168,
+      "g": 198,
+      "b": 209
+    },
+    "hex": "#A8C6D1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E10 - Verde Acqua",
+    "rgb": {
+      "r": 198,
+      "g": 204,
+      "b": 190
+    },
+    "hex": "#C6CCBE",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E11 - Verde Bandeira",
+    "rgb": {
+      "r": 65,
+      "g": 104,
+      "b": 83
+    },
+    "hex": "#416853",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E12 - Azul Bandeira",
+    "rgb": {
+      "r": 41,
+      "g": 79,
+      "b": 116
+    },
+    "hex": "#294F74",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E13 - Amarelo Bandeira",
+    "rgb": {
+      "r": 255,
+      "g": 212,
+      "b": 0
+    },
+    "hex": "#FFD400",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E14 - Concreto",
+    "rgb": {
+      "r": 145,
+      "g": 127,
+      "b": 112
+    },
+    "hex": "#917F70",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E15 - Azul Paraty",
+    "rgb": {
+      "r": 0,
+      "g": 177,
+      "b": 173
+    },
+    "hex": "#00B1AD",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E16 - Pérola",
+    "rgb": {
+      "r": 220,
+      "g": 201,
+      "b": 158
+    },
+    "hex": "#DCC99E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E17 - Amarelo Búzios",
+    "rgb": {
+      "r": 254,
+      "g": 199,
+      "b": 77
+    },
+    "hex": "#FEC74D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E18 - Verde Limão",
+    "rgb": {
+      "r": 125,
+      "g": 161,
+      "b": 100
+    },
+    "hex": "#7DA164",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E19 - Azul Neon",
+    "rgb": {
+      "r": 70,
+      "g": 89,
+      "b": 145
+    },
+    "hex": "#465991",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E20 - Terracota",
+    "rgb": {
+      "r": 148,
+      "g": 59,
+      "b": 45
+    },
+    "hex": "#943B2D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E21 - Laranja",
+    "rgb": {
+      "r": 215,
+      "g": 109,
+      "b": 69
+    },
+    "hex": "#D76D45",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E22 - Azul Urca",
+    "rgb": {
+      "r": 0,
+      "g": 97,
+      "b": 93
+    },
+    "hex": "#00615D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E23 - Rosa Orquídea",
+    "rgb": {
+      "r": 196,
+      "g": 48,
+      "b": 56
+    },
+    "hex": "#C43038",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E24 - Lilás",
+    "rgb": {
+      "r": 171,
+      "g": 124,
+      "b": 170
+    },
+    "hex": "#AB7CAA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E25 - Verde Kiwi",
+    "rgb": {
+      "r": 146,
+      "g": 153,
+      "b": 97
+    },
+    "hex": "#929961",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E26 - Verde Relva",
+    "rgb": {
+      "r": 149,
+      "g": 206,
+      "b": 144
+    },
+    "hex": "#95CE90",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "INT-E27 - Azul Mar",
+    "rgb": {
+      "r": 111,
+      "g": 154,
+      "b": 208
+    },
+    "hex": "#6F9AD0",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PIS-01 - Branco",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PIS-02 - Cinza",
+    "rgb": {
+      "r": 88,
+      "g": 89,
+      "b": 91
+    },
+    "hex": "#58595B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PIS-03 - Azul",
+    "rgb": {
+      "r": 0,
+      "g": 121,
+      "b": 191
+    },
+    "hex": "#0079BF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PIS-04 - Vermelho",
+    "rgb": {
+      "r": 159,
+      "g": 29,
+      "b": 32
+    },
+    "hex": "#9F1D20",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PIS-05 - Verde",
+    "rgb": {
+      "r": 83,
+      "g": 95,
+      "b": 42
+    },
+    "hex": "#535F2A",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "PIS-06 - Amarelo Demarcação",
+    "rgb": {
+      "r": 249,
+      "g": 160,
+      "b": 27
+    },
+    "hex": "#F9A01B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-001 - Branco Neve",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-002 - Branco Gelo",
+    "rgb": {
+      "r": 235,
+      "g": 235,
+      "b": 235
+    },
+    "hex": "#EBEBEB",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-003 - Flamingo",
+    "rgb": {
+      "r": 212,
+      "g": 166,
+      "b": 132
+    },
+    "hex": "#D4A684",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-004 - Amarelo",
+    "rgb": {
+      "r": 228,
+      "g": 211,
+      "b": 155
+    },
+    "hex": "#E4D39B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-005 - Areia",
+    "rgb": {
+      "r": 194,
+      "g": 163,
+      "b": 132
+    },
+    "hex": "#C2A384",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-006 - Palha",
+    "rgb": {
+      "r": 219,
+      "g": 204,
+      "b": 165
+    },
+    "hex": "#DBCCA5",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-007 - Marfim",
+    "rgb": {
+      "r": 230,
+      "g": 207,
+      "b": 153
+    },
+    "hex": "#E6CF99",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-008 - Pêssego",
+    "rgb": {
+      "r": 226,
+      "g": 190,
+      "b": 140
+    },
+    "hex": "#E2BE8C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-009 - Verde Acqua",
+    "rgb": {
+      "r": 198,
+      "g": 204,
+      "b": 190
+    },
+    "hex": "#C6CCBE",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-010 - Azul Ártico",
+    "rgb": {
+      "r": 168,
+      "g": 198,
+      "b": 209
+    },
+    "hex": "#A8C6D1",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-011 - Pérola",
+    "rgb": {
+      "r": 220,
+      "g": 201,
+      "b": 158
+    },
+    "hex": "#DCC99E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-012 - Lilás",
+    "rgb": {
+      "r": 171,
+      "g": 124,
+      "b": 170
+    },
+    "hex": "#AB7CAA",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-013 - Laranja",
+    "rgb": {
+      "r": 215,
+      "g": 109,
+      "b": 69
+    },
+    "hex": "#D76D45",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-014 - Verde Relva",
+    "rgb": {
+      "r": 101,
+      "g": 170,
+      "b": 103
+    },
+    "hex": "#65AA67",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-015 - Azul Mar",
+    "rgb": {
+      "r": 46,
+      "g": 90,
+      "b": 137
+    },
+    "hex": "#2E5A89",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-016 - Amarelo Colonial",
+    "rgb": {
+      "r": 240,
+      "g": 174,
+      "b": 36
+    },
+    "hex": "#F0AE24",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-017 - Verde Angra",
+    "rgb": {
+      "r": 124,
+      "g": 167,
+      "b": 69
+    },
+    "hex": "#7CA745",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-018 - Rosa Orquídea",
+    "rgb": {
+      "r": 196,
+      "g": 48,
+      "b": 56
+    },
+    "hex": "#C43038",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ECO-019 - Rosa Suave",
+    "rgb": {
+      "r": 182,
+      "g": 150,
+      "b": 126
+    },
+    "hex": "#B6967E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-301 - Branco Neve",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-302 - Branco Gelo",
+    "rgb": {
+      "r": 230,
+      "g": 230,
+      "b": 230
+    },
+    "hex": "#E6E6E6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-300 - Alumínio",
+    "rgb": {
+      "r": 107,
+      "g": 107,
+      "b": 107
+    },
+    "hex": "#6B6B6B",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-316 - Platina",
+    "rgb": {
+      "r": 129,
+      "g": 129,
+      "b": 119
+    },
+    "hex": "#818177",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-312 - Grafite Cinza Claro",
+    "rgb": {
+      "r": 56,
+      "g": 57,
+      "b": 52
+    },
+    "hex": "#383934",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-310 - Cinza Médio",
+    "rgb": {
+      "r": 120,
+      "g": 118,
+      "b": 103
+    },
+    "hex": "#787667",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-309 - Cinza Escuro",
+    "rgb": {
+      "r": 36,
+      "g": 37,
+      "b": 31
+    },
+    "hex": "#24251F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-317 - Preto",
+    "rgb": {
+      "r": 0,
+      "g": 0,
+      "b": 0
+    },
+    "hex": "#000000",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-307 - Azul Mar",
+    "rgb": {
+      "r": 19,
+      "g": 106,
+      "b": 126
+    },
+    "hex": "#136A7E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-306 - Azul França",
+    "rgb": {
+      "r": 0,
+      "g": 31,
+      "b": 52
+    },
+    "hex": "#001F34",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-305 - Azul Del Rey",
+    "rgb": {
+      "r": 7,
+      "g": 24,
+      "b": 44
+    },
+    "hex": "#07182C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-320 - Verde Folha",
+    "rgb": {
+      "r": 30,
+      "g": 75,
+      "b": 18
+    },
+    "hex": "#1E4B12",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-319 - Verde Colonial",
+    "rgb": {
+      "r": 24,
+      "g": 38,
+      "b": 25
+    },
+    "hex": "#182619",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-315 - Marrom",
+    "rgb": {
+      "r": 71,
+      "g": 35,
+      "b": 13
+    },
+    "hex": "#47230D",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-311 - Conhaque",
+    "rgb": {
+      "r": 102,
+      "g": 60,
+      "b": 30
+    },
+    "hex": "#663C1E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-318 - Tabaco",
+    "rgb": {
+      "r": 71,
+      "g": 41,
+      "b": 17
+    },
+    "hex": "#472911",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-314 - Marfim",
+    "rgb": {
+      "r": 203,
+      "g": 182,
+      "b": 127
+    },
+    "hex": "#CBB67F",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-303 - Amarelo",
+    "rgb": {
+      "r": 255,
+      "g": 160,
+      "b": 14
+    },
+    "hex": "#FFA00E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-304 - Areia",
+    "rgb": {
+      "r": 216,
+      "g": 176,
+      "b": 124
+    },
+    "hex": "#D8B07C",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-313 - Laranja",
+    "rgb": {
+      "r": 255,
+      "g": 62,
+      "b": 0
+    },
+    "hex": "#FF3E00",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-308 - Cerâmica",
+    "rgb": {
+      "r": 114,
+      "g": 43,
+      "b": 23
+    },
+    "hex": "#722B17",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-321 - Vermelho",
+    "rgb": {
+      "r": 236,
+      "g": 19,
+      "b": 30
+    },
+    "hex": "#EC131E",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "ESM-322 - Vermelho Chassis",
+    "rgb": {
+      "r": 123,
+      "g": 17,
+      "b": 0
+    },
+    "hex": "#7B1100",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "KRY-01 - Branco",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "KRY-02 - Branco Gelo",
+    "rgb": {
+      "r": 182,
+      "g": 182,
+      "b": 182
+    },
+    "hex": "#B6B6B6",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  },
+  {
+    "nome": "EBA-01 - Branco",
+    "rgb": {
+      "r": 255,
+      "g": 255,
+      "b": 255
+    },
+    "hex": "#FFFFFF",
+    "lab": null,
+    "lrv": null,
+    "ncs": null,
+    "espectro": null
+  }
+]
