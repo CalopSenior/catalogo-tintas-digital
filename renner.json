@@ -3471,19 +3471,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1024-1 - LJ000 - MARFIM",
-    "rgb": {
-      "r": 233,
-      "g": 227,
-      "b": 214
-    },
-    "hex": "#E9E3D6",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1025 - LJ000 - MARIPOSA CINZENTA",
     "rgb": {
       "r": 209,
@@ -5480,19 +5467,6 @@
       "b": 187
     },
     "hex": "#D0AEBB",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1045-5 - VE000 - KEEPSAKE ROSE",
-    "rgb": {
-      "r": 178,
-      "g": 134,
-      "b": 146
-    },
-    "hex": "#B28692",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -8002,19 +7976,6 @@
       "b": 58
     },
     "hex": "#6E483A",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1072-4 - VL000 - TAPEÇARIA",
-    "rgb": {
-      "r": 196,
-      "g": 167,
-      "b": 154
-    },
-    "hex": "#C4A79A",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -11603,19 +11564,6 @@
       "b": 217
     },
     "hex": "#EAE6D9",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1101-2 - LJ000 - EFEITO SÉPIA",
-    "rgb": {
-      "r": 229,
-      "g": 221,
-      "b": 200
-    },
-    "hex": "#E5DDC8",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -20111,19 +20059,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1149-5 - AC000 - BARÍTON0",
-    "rgb": {
-      "r": 111,
-      "g": 141,
-      "b": 150
-    },
-    "hex": "#6F8D96",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1150-1 - AC000 - RESPINGO D'ÁGUA",
     "rgb": {
       "r": 210,
@@ -20274,19 +20209,6 @@
       "b": 217
     },
     "hex": "#B3D0D9",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1151-4 - AC000 - CRYSTAL LAKE",
-    "rgb": {
-      "r": 134,
-      "g": 181,
-      "b": 196
-    },
-    "hex": "#86B5C4",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -39923,19 +39845,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG17-10 - VE000 - TUTTI FRUTTI",
-    "rgb": {
-      "r": 198,
-      "g": 90,
-      "b": 135
-    },
-    "hex": "#C65A87",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG18-01 - BR000 - CREME DE CUPUAÇU",
     "rgb": {
       "r": 243,
@@ -40372,32 +40281,6 @@
       "b": 207
     },
     "hex": "#EFDACF",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-16 - VM000 - CAVIAR",
-    "rgb": {
-      "r": 197,
-      "g": 150,
-      "b": 136
-    },
-    "hex": "#C59688",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-32 - VM000 - INDIAN PAINTBRUSH",
-    "rgb": {
-      "r": 175,
-      "g": 89,
-      "b": 89
-    },
-    "hex": "#AF5959",
     "lab": null,
     "lrv": null,
     "ncs": null,

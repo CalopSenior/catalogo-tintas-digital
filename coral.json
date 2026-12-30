@@ -793,19 +793,6 @@
     "espectro": null
   },
   {
-    "nome": "Vilarejo - 25YY 77/087",
-    "rgb": {
-      "r": 235,
-      "g": 223,
-      "b": 207
-    },
-    "hex": "#EBDFCF",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "Camafeu Branco - 30YY 82/039",
     "rgb": {
       "r": 235,
@@ -982,19 +969,6 @@
       "b": 206
     },
     "hex": "#F2E6CE",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Bolo de Iogurte - 23YY 86/081",
-    "rgb": {
-      "r": 245,
-      "g": 233,
-      "b": 218
-    },
-    "hex": "#F5E9DA",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -1235,19 +1209,6 @@
     "espectro": null
   },
   {
-    "nome": "Sequilho Mineiro - 65YY 90/062",
-    "rgb": {
-      "r": 244,
-      "g": 240,
-      "b": 227
-    },
-    "hex": "#F4F0E3",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "Flor de Orvalha - 79YY 84/126",
     "rgb": {
       "r": 238,
@@ -1398,19 +1359,6 @@
       "b": 222
     },
     "hex": "#EAE9DE",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Tigre Branco - 83YY 89/055",
-    "rgb": {
-      "r": 241,
-      "g": 240,
-      "b": 227
-    },
-    "hex": "#F1F0E3",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -2405,19 +2353,6 @@
     "espectro": null
   },
   {
-    "nome": "Doce Vida - 80RR 77/083",
-    "rgb": {
-      "r": 241,
-      "g": 218,
-      "b": 218
-    },
-    "hex": "#F1DADA",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "Papel de Bala - 71RR 58/199",
     "rgb": {
       "r": 235,
@@ -2893,19 +2828,6 @@
       "b": 68
     },
     "hex": "#953344",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Rosa Primavera - 76RR 40/294",
-    "rgb": {
-      "r": 219,
-      "g": 144,
-      "b": 153
-    },
-    "hex": "#DB9099",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -6890,19 +6812,6 @@
     "espectro": null
   },
   {
-    "nome": "Suco de Cajá - 22YY 80/211",
-    "rgb": {
-      "r": 253,
-      "g": 224,
-      "b": 186
-    },
-    "hex": "#FDE0BA",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "Caravela Dourada - 14YY 57/556",
     "rgb": {
       "r": 250,
@@ -7482,19 +7391,6 @@
       "b": 188
     },
     "hex": "#F3DCBC",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Palácio Dourado - 21YY 45/405",
-    "rgb": {
-      "r": 213,
-      "g": 165,
-      "b": 95
-    },
-    "hex": "#D5A55F",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -8535,19 +8431,6 @@
       "b": 52
     },
     "hex": "#FACA34",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Amarelo Fabuloso - 34YY 55/802",
-    "rgb": {
-      "r": 244,
-      "g": 181,
-      "b": 0
-    },
-    "hex": "#F4B500",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -9685,19 +9568,6 @@
     "espectro": null
   },
   {
-    "nome": "Som da Natureza - 91YY 82/235",
-    "rgb": {
-      "r": 232,
-      "g": 233,
-      "b": 184
-    },
-    "hex": "#E8E9B8",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "Mesa de Pôquer - 91YY 23/374",
     "rgb": {
       "r": 123,
@@ -10264,19 +10134,6 @@
       "b": 45
     },
     "hex": "#5A5A2D",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Raio da Manhã - 85YY 89/109",
-    "rgb": {
-      "r": 242,
-      "g": 240,
-      "b": 217
-    },
-    "hex": "#F2F0D9",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -18246,19 +18103,6 @@
       "b": 211
     },
     "hex": "#BAB5D3",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "Cheiro de Lavanda - 16RB 38/235",
-    "rgb": {
-      "r": 165,
-      "g": 155,
-      "b": 198
-    },
-    "hex": "#A59BC6",
     "lab": null,
     "lrv": null,
     "ncs": null,
