@@ -1,18 +1,5 @@
 [
   {
-    "nome": "000 - 1 - Branco Neve - A001",
-    "rgb": {
-      "r": 255,
-      "g": 255,
-      "b": 255
-    },
-    "hex": "#FFFFFF",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "001 - 1 - Pergaminho - P208",
     "rgb": {
       "r": 222,
@@ -33573,49 +33560,6 @@
     "espectro": null
   },
   {
-    "nome": "277 - 5 - Terra Roxa - E253",
-    "rgb": {
-      "r": 187,
-      "g": 117,
-      "b": 97
-    },
-    "hex": "#BB7561",
-    "lab": {
-      "L": 56.24,
-      "a": 25.28,
-      "b": 22.55
-    },
-    "lrv": null,
-    "ncs": "3139-Y71R",
-    "espectro": null
-  },
-  {
-    "nome": "278 - 1 - Areia - RM003",
-    "rgb": {
-      "r": 211,
-      "g": 191,
-      "b": 169
-    },
-    "hex": "#D3BFA9",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "278 - 2 - Camurça - RM005",
-    "rgb": {
-      "r": 196,
-      "g": 172,
-      "b": 144
-    },
-    "hex": "#C4AC90",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "278 - 3 - Vermelho Cardinal - RM027",
     "rgb": {
       "r": 185,
@@ -33650,23 +33594,6 @@
     "espectro": null
   },
   {
-    "nome": "278 - 5 - Estrada de Terra - E371",
-    "rgb": {
-      "r": 131,
-      "g": 111,
-      "b": 98
-    },
-    "hex": "#836F62",
-    "lab": {
-      "L": 48.36,
-      "a": 5.69,
-      "b": 10.15
-    },
-    "lrv": null,
-    "ncs": "6009-Y50R",
-    "espectro": null
-  },
-  {
     "nome": "279 - 1 - Erva-doce - RM008",
     "rgb": {
       "r": 235,
@@ -33698,23 +33625,6 @@
     },
     "lrv": null,
     "ncs": "0610-G08Y",
-    "espectro": null
-  },
-  {
-    "nome": "279 - 3 - Cashmere - N053",
-    "rgb": {
-      "r": 159,
-      "g": 175,
-      "b": 150
-    },
-    "hex": "#9FAF96",
-    "lab": {
-      "L": 69.64,
-      "a": -10.28,
-      "b": 10.95
-    },
-    "lrv": null,
-    "ncs": "3015-G27Y",
     "espectro": null
   },
   {
@@ -33783,87 +33693,6 @@
     },
     "lrv": null,
     "ncs": "2428-R93B",
-    "espectro": null
-  },
-  {
-    "nome": "280 - 1 - Gelo - RM012",
-    "rgb": {
-      "r": 224,
-      "g": 221,
-      "b": 210
-    },
-    "hex": "#E0DDD2",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "280 - 2 - Prata - C161",
-    "rgb": {
-      "r": 192,
-      "g": 192,
-      "b": 186
-    },
-    "hex": "#C0C0BA",
-    "lab": {
-      "L": 77.55,
-      "a": -1.09,
-      "b": 3.01
-    },
-    "lrv": null,
-    "ncs": "2601-Y03R",
-    "espectro": null
-  },
-  {
-    "nome": "280 - 3 - Grisalho - C148",
-    "rgb": {
-      "r": 198,
-      "g": 194,
-      "b": 186
-    },
-    "hex": "#C6C2BA",
-    "lab": {
-      "L": 78.54,
-      "a": -0.03,
-      "b": 4.5
-    },
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "280 - 4 - Andiroba - C373",
-    "rgb": {
-      "r": 202,
-      "g": 193,
-      "b": 184
-    },
-    "hex": "#CAC1B8",
-    "lab": {
-      "L": 78.55,
-      "a": 1.59,
-      "b": 5.64
-    },
-    "lrv": null,
-    "ncs": "2204-Y60R",
-    "espectro": null
-  },
-  {
-    "nome": "280 - 5 - Elefante - D161",
-    "rgb": {
-      "r": 162,
-      "g": 162,
-      "b": 157
-    },
-    "hex": "#A2A29D",
-    "lab": {
-      "L": 66.49,
-      "a": -0.94,
-      "b": 2.59
-    },
-    "lrv": null,
-    "ncs": "3902-G68Y",
     "espectro": null
   },
   {
