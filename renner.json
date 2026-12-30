@@ -156,7 +156,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG0994-6 - CZ000 - HUSKY ",
+    "nome": "PPG0994-6 - CZ000 - HUSKY",
     "rgb": {
       "r": 146,
       "g": 149,
@@ -234,7 +234,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG0995-5 - CC000 - LÂMINA ",
+    "nome": "PPG0995-5 - CC000 - LÂMINA",
     "rgb": {
       "r": 159,
       "g": 159,
@@ -845,7 +845,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG0999-5 - LJ000 - CLIMA AGRADÁVEL\n",
+    "nome": "PPG0999-5 - LJ000 - CLIMA AGRADÁVEL",
     "rgb": {
       "r": 139,
       "g": 131,
@@ -1593,19 +1593,6 @@
       "b": 79
     },
     "hex": "#61574F",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1006-1 - BR000 - GESSO",
-    "rgb": {
-      "r": 238,
-      "g": 237,
-      "b": 229
-    },
-    "hex": "#EEEDE5",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -2626,7 +2613,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1016-6 - VM000 - MARMOTA ",
+    "nome": "PPG1016-6 - VM000 - MARMOTA",
     "rgb": {
       "r": 143,
       "g": 116,
@@ -2750,19 +2737,6 @@
       "b": 75
     },
     "hex": "#60504B",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1017-3 - VL000 - GRATA RECORDAÇÃO",
-    "rgb": {
-      "r": 201,
-      "g": 188,
-      "b": 183
-    },
-    "hex": "#C9BCB7",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -3445,7 +3419,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1024-4 - LJ000 - MARIPOSA ",
+    "nome": "PPG1024-4 - LJ000 - MARIPOSA",
     "rgb": {
       "r": 209,
       "g": 201,
@@ -3848,7 +3822,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1028-2 - LA000 - VIAGEM DOS SONHOS ",
+    "nome": "PPG1028-2 - LA000 - VIAGEM DOS SONHOS",
     "rgb": {
       "r": 211,
       "g": 208,
@@ -4212,7 +4186,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1031-6 - LA000 - ABACATE ",
+    "nome": "PPG1031-6 - LA000 - ABACATE",
     "rgb": {
       "r": 103,
       "g": 100,
@@ -4303,7 +4277,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1032-5 - LJ000 - TARTARUGA ",
+    "nome": "PPG1032-5 - LJ000 - TARTARUGA",
     "rgb": {
       "r": 135,
       "g": 129,
@@ -4316,7 +4290,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1032-6 - LJ000 - CORTE DO REI ",
+    "nome": "PPG1032-6 - LJ000 - CORTE DO REI",
     "rgb": {
       "r": 113,
       "g": 108,
@@ -4336,19 +4310,6 @@
       "b": 77
     },
     "hex": "#5F5A4D",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1032-1 - CC000 - NEVOEIRO CINZA",
-    "rgb": {
-      "r": 206,
-      "g": 204,
-      "b": 191
-    },
-    "hex": "#CECCBF",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -4433,7 +4394,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1033-7 - VI000 - BRASA DE CARVÃO ",
+    "nome": "PPG1033-7 - VI000 - BRASA DE CARVÃO",
     "rgb": {
       "r": 71,
       "g": 78,
@@ -4563,7 +4524,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1035-3 - AC000 - BORBOLETA AZUL ",
+    "nome": "PPG1035-3 - AC000 - BORBOLETA AZUL",
     "rgb": {
       "r": 164,
       "g": 186,
@@ -4589,7 +4550,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1035-5 - AC000 - POÇA DE ÁGUA ",
+    "nome": "PPG1035-5 - AC000 - POÇA DE ÁGUA",
     "rgb": {
       "r": 109,
       "g": 134,
@@ -4667,7 +4628,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1036-4 - AC000 - APÓS A TEMPESTADE ",
+    "nome": "PPG1036-4 - AC000 - APÓS A TEMPESTADE",
     "rgb": {
       "r": 147,
       "g": 160,
@@ -4680,7 +4641,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1036-5 - AC000 - PASSEIO NOTURNO ",
+    "nome": "PPG1036-5 - AC000 - PASSEIO NOTURNO",
     "rgb": {
       "r": 124,
       "g": 135,
@@ -4810,7 +4771,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1037-7 - AZ000 - FEITIÇO ",
+    "nome": "PPG1037-7 - AZ000 - FEITIÇO",
     "rgb": {
       "r": 70,
       "g": 75,
@@ -4940,7 +4901,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1039-3 - CC000 - ESPELHO, ESPELHO MEU ",
+    "nome": "PPG1039-3 - CC000 - ESPELHO, ESPELHO MEU",
     "rgb": {
       "r": 170,
       "g": 177,
@@ -4966,7 +4927,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1039-5 - AZ000 - GOLFINHO ",
+    "nome": "PPG1039-5 - AZ000 - GOLFINHO",
     "rgb": {
       "r": 125,
       "g": 134,
@@ -4999,19 +4960,6 @@
       "b": 86
     },
     "hex": "#445056",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1039-1 - CC000 - FANTASMA SUSSURRANTE",
-    "rgb": {
-      "r": 205,
-      "g": 211,
-      "b": 210
-    },
-    "hex": "#CDD3D2",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -5187,7 +5135,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1041-6 - AZ000 - CINZA CHUMBO ",
+    "nome": "PPG1041-6 - AZ000 - CINZA CHUMBO",
     "rgb": {
       "r": 106,
       "g": 118,
@@ -5382,7 +5330,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1043-7 - VT000 - CHAMA DA LAREIRA ",
+    "nome": "PPG1043-7 - VT000 - CHAMA DA LAREIRA",
     "rgb": {
       "r": 72,
       "g": 75,
@@ -5577,7 +5525,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1045-5 - VE000 - LEMBRANÇA ROSA ",
+    "nome": "PPG1045-5 - VE000 - LEMBRANÇA ROSA",
     "rgb": {
       "r": 178,
       "g": 134,
@@ -6578,7 +6526,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1056-6 - VM000 - PLANTA DE FOGO ",
+    "nome": "PPG1056-6 - VM000 - PLANTA DE FOGO",
     "rgb": {
       "r": 158,
       "g": 91,
@@ -6786,19 +6734,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1058-4 - VM000 - MESA ROSA",
-    "rgb": {
-      "r": 223,
-      "g": 177,
-      "b": 168
-    },
-    "hex": "#DFB1A8",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1059-1 - VM000 - CREME DE DAMASCO",
     "rgb": {
       "r": 239,
@@ -6812,7 +6747,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1059-2 - VM000 - BOLO DE ANIVERSÁRIO ",
+    "nome": "PPG1059-2 - VM000 - BOLO DE ANIVERSÁRIO",
     "rgb": {
       "r": 234,
       "g": 210,
@@ -6981,19 +6916,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1060-3 - VM000 - PATA DE CANGURU",
-    "rgb": {
-      "r": 223,
-      "g": 202,
-      "b": 197
-    },
-    "hex": "#DFCAC5",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1061-1 - BR000 - TORTA DE BOLACHA",
     "rgb": {
       "r": 240,
@@ -7111,7 +7033,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1062-3 - VL000 - GENGIBRE EM PÓ ",
+    "nome": "PPG1062-3 - VL000 - GENGIBRE EM PÓ",
     "rgb": {
       "r": 228,
       "g": 206,
@@ -7170,19 +7092,6 @@
       "b": 62
     },
     "hex": "#874F3E",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1062-7 - VM000 - CHOCOLATE QUENTE",
-    "rgb": {
-      "r": 136,
-      "g": 79,
-      "b": 62
-    },
-    "hex": "#884F3E",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -7501,7 +7410,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1066-4 - VL000 - ADORÁVEL ",
+    "nome": "PPG1066-4 - VL000 - ADORÁVEL",
     "rgb": {
       "r": 223,
       "g": 186,
@@ -7735,7 +7644,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1069-1 - VL000 - BUQUÊ DE CASAMENTO ",
+    "nome": "PPG1069-1 - VL000 - BUQUÊ DE CASAMENTO",
     "rgb": {
       "r": 240,
       "g": 219,
@@ -7865,7 +7774,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1070-4 - VL000 - ARGILA ",
+    "nome": "PPG1070-4 - VL000 - ARGILA",
     "rgb": {
       "r": 214,
       "g": 162,
@@ -7930,7 +7839,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1071-2 - VL000 - DIVERSÃO ",
+    "nome": "PPG1071-2 - VL000 - DIVERSÃO",
     "rgb": {
       "r": 235,
       "g": 213,
@@ -8736,7 +8645,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1079-7 - VL000 - MELAÇO DE CANA ",
+    "nome": "PPG1079-7 - VL000 - MELAÇO DE CANA",
     "rgb": {
       "r": 118,
       "g": 86,
@@ -8847,19 +8756,6 @@
       "b": 72
     },
     "hex": "#8E6848",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1080-7 - VL000 - PEDRA ESCORREGADIA",
-    "rgb": {
-      "r": 142,
-      "g": 104,
-      "b": 75
-    },
-    "hex": "#8E684B",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -9087,7 +8983,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1083-4 - VL000 - DUNAS ",
+    "nome": "PPG1083-4 - VL000 - DUNAS",
     "rgb": {
       "r": 232,
       "g": 206,
@@ -9295,7 +9191,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1085-6 - LJ000 - CAIXA DE CHAPÉU ",
+    "nome": "PPG1085-6 - LJ000 - CAIXA DE CHAPÉU",
     "rgb": {
       "r": 144,
       "g": 119,
@@ -9607,7 +9503,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1089-2 - LJ000 - AROMA DE MAGNÓLIA ",
+    "nome": "PPG1089-2 - LJ000 - AROMA DE MAGNÓLIA",
     "rgb": {
       "r": 247,
       "g": 230,
@@ -9659,7 +9555,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1089-6 - VL000 - CÉU DE MEL ",
+    "nome": "PPG1089-6 - VL000 - CÉU DE MEL",
     "rgb": {
       "r": 190,
       "g": 144,
@@ -9698,7 +9594,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1090-2 - LJ000 - TEMPERO É BOM ",
+    "nome": "PPG1090-2 - LJ000 - TEMPERO É BOM",
     "rgb": {
       "r": 237,
       "g": 205,
@@ -9945,7 +9841,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1092-7 - LJ000 - PALHA ",
+    "nome": "PPG1092-7 - LJ000 - PALHA",
     "rgb": {
       "r": 153,
       "g": 116,
@@ -12279,19 +12175,6 @@
       "b": 218
     },
     "hex": "#EFE9DA",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1104-2 - LA000 - ABADIA",
-    "rgb": {
-      "r": 236,
-      "g": 229,
-      "b": 208
-    },
-    "hex": "#ECE5D0",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -16744,7 +16627,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1127_4 - AM000 - GARGOYLE ",
+    "nome": "PPG1127_4 - AM000 - GARGOYLE",
     "rgb": {
       "r": 175,
       "g": 178,
@@ -17966,7 +17849,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1134-4 - VZ000 - PINHEIRO SILENCIOSO ",
+    "nome": "PPG1134-4 - VZ000 - PINHEIRO SILENCIOSO",
     "rgb": {
       "r": 178,
       "g": 197,
@@ -19448,19 +19331,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1142-7 - AE000 - AVE IMPERIAL",
-    "rgb": {
-      "r": 15,
-      "g": 95,
-      "b": 92
-    },
-    "hex": "#0F5F5C",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1143-1 - BR000 - NÉVOA DELICADA",
     "rgb": {
       "r": 225,
@@ -19487,7 +19357,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1143-3 - AE000 - BANHO DE MAR ",
+    "nome": "PPG1143-3 - AE000 - BANHO DE MAR",
     "rgb": {
       "r": 182,
       "g": 204,
@@ -19604,7 +19474,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1144-3 - AE000 - RIACHO ",
+    "nome": "PPG1144-3 - AE000 - RIACHO",
     "rgb": {
       "r": 190,
       "g": 207,
@@ -19695,7 +19565,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1145-2 - BR000 - BONECO DE NEVE ",
+    "nome": "PPG1145-2 - BR000 - BONECO DE NEVE",
     "rgb": {
       "r": 217,
       "g": 230,
@@ -19708,7 +19578,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1145-3 - AE000 - BANHO DE MAR ",
+    "nome": "PPG1145-3 - AE000 - BANHO DE MAR",
     "rgb": {
       "r": 182,
       "g": 204,
@@ -20800,7 +20670,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1155-4 - AZ000 - CONSTELAÇÃO ",
+    "nome": "PPG1155-4 - AZ000 - CONSTELAÇÃO",
     "rgb": {
       "r": 187,
       "g": 205,
@@ -21223,19 +21093,6 @@
       "b": 221
     },
     "hex": "#C4D2DD",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1159-7 - AZ000 - CANTANDO BLUES ",
-    "rgb": {
-      "r": 37,
-      "g": 82,
-      "b": 105
-    },
-    "hex": "#255269",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -26078,7 +25935,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1187-4 - VO000 - RIO  VERMELHO",
+    "nome": "PPG1187-4 - VO000 - RIO VERMELHO",
     "rgb": {
       "r": 240,
       "g": 155,
@@ -26091,7 +25948,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1187-5 - VO000 - CEDRO VERMELHO ",
+    "nome": "PPG1187-5 - VO000 - CEDRO VERMELHO",
     "rgb": {
       "r": 220,
       "g": 118,
@@ -26124,19 +25981,6 @@
       "b": 62
     },
     "hex": "#B1393E",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1187-4 - VO000 - RIO VERMELHO",
-    "rgb": {
-      "r": 240,
-      "g": 155,
-      "b": 157
-    },
-    "hex": "#F09B9D",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -26228,19 +26072,6 @@
       "b": 76
     },
     "hex": "#CB484C",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1188-3 - VM000 - VINHO ROSÉ",
-    "rgb": {
-      "r": 250,
-      "g": 194,
-      "b": 191
-    },
-    "hex": "#FAC2BF",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -26390,7 +26221,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1190-5 - VM000 - GOIABA ",
+    "nome": "PPG1190-5 - VM000 - GOIABA",
     "rgb": {
       "r": 223,
       "g": 128,
@@ -26624,7 +26455,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1193-2 - VL000 - FLAMINGO ",
+    "nome": "PPG1193-2 - VL000 - FLAMINGO",
     "rgb": {
       "r": 247,
       "g": 226,
@@ -26650,7 +26481,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1193-4 - VM000 - DOCE ANJINHO ",
+    "nome": "PPG1193-4 - VM000 - DOCE ANJINHO",
     "rgb": {
       "r": 244,
       "g": 200,
@@ -26689,7 +26520,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1193-7 - VM000 - PEDRA DE CANELA ",
+    "nome": "PPG1193-7 - VM000 - PEDRA DE CANELA",
     "rgb": {
       "r": 207,
       "g": 83,
@@ -26728,7 +26559,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1194-3 - VL000 - AMBROSIA ",
+    "nome": "PPG1194-3 - VL000 - AMBROSIA",
     "rgb": {
       "r": 245,
       "g": 222,
@@ -26754,7 +26585,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1194-5 - VM000 - CALOR DE BOAS-VINDAS ",
+    "nome": "PPG1194-5 - VM000 - CALOR DE BOAS-VINDAS",
     "rgb": {
       "r": 230,
       "g": 143,
@@ -26780,26 +26611,13 @@
     "espectro": null
   },
   {
-    "nome": "PPG1194-7 - VM000 - LARANJA AVERMELHADO ",
+    "nome": "PPG1194-7 - VM000 - LARANJA AVERMELHADO",
     "rgb": {
       "r": 193,
       "g": 83,
       "b": 57
     },
     "hex": "#C15339",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1194-3 - VL000 - AMBROSIA",
-    "rgb": {
-      "r": 245,
-      "g": 222,
-      "b": 212
-    },
-    "hex": "#F5DED4",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -26871,7 +26689,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1195-6 - VL000 - ARGILA INDIANA ",
+    "nome": "PPG1195-6 - VL000 - ARGILA INDIANA",
     "rgb": {
       "r": 236,
       "g": 138,
@@ -26936,7 +26754,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1196-4 - VL000 - BARCO DE CAMARÃO ",
+    "nome": "PPG1196-4 - VL000 - BARCO DE CAMARÃO",
     "rgb": {
       "r": 248,
       "g": 190,
@@ -27040,7 +26858,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1197-5 - VL000 - MARMELADA DE LARANJA ",
+    "nome": "PPG1197-5 - VL000 - MARMELADA DE LARANJA",
     "rgb": {
       "r": 254,
       "g": 172,
@@ -27092,7 +26910,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1198-2 - VL000 - PÊSSEGO EM CALDA ",
+    "nome": "PPG1198-2 - VL000 - PÊSSEGO EM CALDA",
     "rgb": {
       "r": 245,
       "g": 212,
@@ -27105,7 +26923,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1198-3 - VL000 - ESPUMANTE ROSÉ ",
+    "nome": "PPG1198-3 - VL000 - ESPUMANTE ROSÉ",
     "rgb": {
       "r": 245,
       "g": 198,
@@ -27118,7 +26936,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1198-4 - VL000 - LICOR DE LARANJA ",
+    "nome": "PPG1198-4 - VL000 - LICOR DE LARANJA",
     "rgb": {
       "r": 240,
       "g": 171,
@@ -27235,7 +27053,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1199-6 - VL000 - MARROM ARGILA ",
+    "nome": "PPG1199-6 - VL000 - MARROM ARGILA",
     "rgb": {
       "r": 199,
       "g": 124,
@@ -27703,7 +27521,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1200-3 - VL000 - COCHILO ",
+    "nome": "PPG1200-3 - VL000 - COCHILO",
     "rgb": {
       "r": 242,
       "g": 195,
@@ -27729,7 +27547,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1200-5 - VL000 - RAIZ DE GENGIBRE ",
+    "nome": "PPG1200-5 - VL000 - RAIZ DE GENGIBRE",
     "rgb": {
       "r": 210,
       "g": 136,
@@ -27742,7 +27560,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1200-6 - VL000 - CAFÉ DA TARDE ",
+    "nome": "PPG1200-6 - VL000 - CAFÉ DA TARDE",
     "rgb": {
       "r": 196,
       "g": 116,
@@ -27846,7 +27664,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1201-6 - VL000 - PÃO DE GENGIBRE ",
+    "nome": "PPG1201-6 - VL000 - PÃO DE GENGIBRE",
     "rgb": {
       "r": 207,
       "g": 129,
@@ -27911,7 +27729,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1202-3 - VL000 - SOPA DE LEGUMES ",
+    "nome": "PPG1202-3 - VL000 - SOPA DE LEGUMES",
     "rgb": {
       "r": 244,
       "g": 220,
@@ -28238,11 +28056,11 @@
   {
     "nome": "PPG1205-4 - LJ000 - ABELHA",
     "rgb": {
-      "r": 256,
+      "r": 255,
       "g": 219,
       "b": 165
     },
-    "hex": "#100DBA5",
+    "hex": "#FFDBA5",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -28290,18 +28108,18 @@
   {
     "nome": "PPG1206 - LJ000 - ABELHA",
     "rgb": {
-      "r": 256,
+      "r": 255,
       "g": 219,
       "b": 165
     },
-    "hex": "#100DBA5",
+    "hex": "#FFDBA5",
     "lab": null,
     "lrv": null,
     "ncs": null,
     "espectro": null
   },
   {
-    "nome": "PPG1206-1 - LA000 - FLOR DE LÓTUS ",
+    "nome": "PPG1206-1 - LA000 - FLOR DE LÓTUS",
     "rgb": {
       "r": 246,
       "g": 239,
@@ -28327,7 +28145,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1206-3 - LJ000 - SEDA BRILHANTE ",
+    "nome": "PPG1206-3 - LJ000 - SEDA BRILHANTE",
     "rgb": {
       "r": 248,
       "g": 236,
@@ -28340,7 +28158,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1206-4 - LJ000 - SERRAGEM ",
+    "nome": "PPG1206-4 - LJ000 - SERRAGEM",
     "rgb": {
       "r": 252,
       "g": 229,
@@ -28366,7 +28184,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1206-6 - LJ000 - PENUGEM ",
+    "nome": "PPG1206-6 - LJ000 - PENUGEM",
     "rgb": {
       "r": 255,
       "g": 210,
@@ -28418,7 +28236,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1207-2 - LJ000 - COGUMELO DOURADO ",
+    "nome": "PPG1207-2 - LJ000 - COGUMELO DOURADO",
     "rgb": {
       "r": 245,
       "g": 231,
@@ -28522,7 +28340,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1208-2 - LJ000 - APIMENTADO ",
+    "nome": "PPG1208-2 - LJ000 - APIMENTADO",
     "rgb": {
       "r": 244,
       "g": 233,
@@ -28678,7 +28496,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1209-6 - LJ000 - MALHA DE BRONZE ",
+    "nome": "PPG1209-6 - LJ000 - MALHA DE BRONZE",
     "rgb": {
       "r": 226,
       "g": 169,
@@ -28862,11 +28680,11 @@
   {
     "nome": "PPG1211-4 - LJ000 - ESTRELINHA BRILHANTE",
     "rgb": {
-      "r": 256,
+      "r": 255,
       "g": 225,
       "b": 156
     },
-    "hex": "#100E19C",
+    "hex": "#FFE19C",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -28886,7 +28704,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1211-6 - LJ000 - FESTA NA PRAIA ",
+    "nome": "PPG1211-6 - LJ000 - FESTA NA PRAIA",
     "rgb": {
       "r": 255,
       "g": 200,
@@ -28901,11 +28719,11 @@
   {
     "nome": "PPG1211-7 - LJ000 - VAI QUERENDO",
     "rgb": {
-      "r": 258,
+      "r": 255,
       "g": 192,
       "b": 71
     },
-    "hex": "#102C047",
+    "hex": "#FFC047",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -28914,11 +28732,11 @@
   {
     "nome": "PPG1212 - LJ000 - ESTRELINHA BRILHANTE",
     "rgb": {
-      "r": 256,
+      "r": 255,
       "g": 225,
       "b": 156
     },
-    "hex": "#100E19C",
+    "hex": "#FFE19C",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -29005,11 +28823,11 @@
   {
     "nome": "PPG1212-7 - LJ000 - FLUTUANTE",
     "rgb": {
-      "r": 262,
+      "r": 255,
       "g": 203,
       "b": 59
     },
-    "hex": "#106CB3B",
+    "hex": "#FFCB3B",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -29146,7 +28964,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1214-2 - LA000 - LÃ DOURADA ",
+    "nome": "PPG1214-2 - LA000 - LÃ DOURADA",
     "rgb": {
       "r": 242,
       "g": 234,
@@ -29185,7 +29003,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1214-5 - LA000 - FLOR FORSYTHIA ",
+    "nome": "PPG1214-5 - LA000 - FLOR FORSYTHIA",
     "rgb": {
       "r": 248,
       "g": 216,
@@ -29250,7 +29068,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1215-2 - LA000 - RISO BRILHANTE ",
+    "nome": "PPG1215-2 - LA000 - RISO BRILHANTE",
     "rgb": {
       "r": 240,
       "g": 237,
@@ -29458,7 +29276,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1217-2 - LA000 - LIMA LIMITADA ",
+    "nome": "PPG1217-2 - LA000 - LIMA LIMITADA",
     "rgb": {
       "r": 239,
       "g": 232,
@@ -31850,7 +31668,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1229-7 - AE000 - VERDE ESPERANÇA ",
+    "nome": "PPG1229-7 - AE000 - VERDE ESPERANÇA",
     "rgb": {
       "r": 0,
       "g": 137,
@@ -32045,7 +31863,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1230-7 - AE000 - FLORESTA MEDIEVAL ",
+    "nome": "PPG1230-7 - AE000 - FLORESTA MEDIEVAL",
     "rgb": {
       "r": 0,
       "g": 124,
@@ -32539,7 +32357,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1233-1 - BR000 - ESPÍRITO LIVRE ",
+    "nome": "PPG1233-1 - BR000 - ESPÍRITO LIVRE",
     "rgb": {
       "r": 222,
       "g": 238,
@@ -35308,7 +35126,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG1248_7 - RX000 - REIGN OVER ME ",
+    "nome": "PPG1248_7 - RX000 - REIGN OVER ME",
     "rgb": {
       "r": 93,
       "g": 93,
@@ -36875,19 +36693,6 @@
       "b": 118
     },
     "hex": "#196A76",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG13-01 - VO000 - SEMENTE DE ROMÃ",
-    "rgb": {
-      "r": 142,
-      "g": 87,
-      "b": 93
-    },
-    "hex": "#8E575D",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -39897,7 +39702,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG17-16 - VM000 - VÊNUS ",
+    "nome": "PPG17-16 - VM000 - VÊNUS",
     "rgb": {
       "r": 222,
       "g": 98,
@@ -40118,45 +39923,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG17-04 - AX000 - QUIMONO",
-    "rgb": {
-      "r": 108,
-      "g": 134,
-      "b": 183
-    },
-    "hex": "#6C86B7",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-07 - MG000 - RAINHA",
-    "rgb": {
-      "r": 130,
-      "g": 109,
-      "b": 149
-    },
-    "hex": "#826D95",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-09 - VE000 - CANTAROLAR",
-    "rgb": {
-      "r": 204,
-      "g": 110,
-      "b": 148
-    },
-    "hex": "#CC6E94",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG17-10 - VE000 - TUTTI FRUTTI",
     "rgb": {
       "r": 198,
@@ -40164,84 +39930,6 @@
       "b": 135
     },
     "hex": "#C65A87",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-13 - VO000 - VERMELHO QUEIMADO",
-    "rgb": {
-      "r": 203,
-      "g": 72,
-      "b": 76
-    },
-    "hex": "#CB484C",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-16 - VM000 - VÊNUS ",
-    "rgb": {
-      "r": 222,
-      "g": 98,
-      "b": 78
-    },
-    "hex": "#DE624E",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-17 - LJ000 - CREME DE BAUNILHA",
-    "rgb": {
-      "r": 255,
-      "g": 206,
-      "b": 106
-    },
-    "hex": "#FFCE6A",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-21 - VL000 - MAMÃO",
-    "rgb": {
-      "r": 251,
-      "g": 169,
-      "b": 113
-    },
-    "hex": "#FBA971",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-28 - VI000 - ERVA MATE",
-    "rgb": {
-      "r": 122,
-      "g": 142,
-      "b": 104
-    },
-    "hex": "#7A8E68",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG17-31 - AE000 - TURMALINA",
-    "rgb": {
-      "r": 141,
-      "g": 201,
-      "b": 192
-    },
-    "hex": "#8DC9C0",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -40521,7 +40209,7 @@
     "espectro": null
   },
   {
-    "nome": "PPG18-22 - VO000 - MALVA ",
+    "nome": "PPG18-22 - VO000 - MALVA",
     "rgb": {
       "r": 157,
       "g": 104,
@@ -40697,71 +40385,6 @@
       "b": 136
     },
     "hex": "#C59688",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-22 - VO000 - MALVA ",
-    "rgb": {
-      "r": 157,
-      "g": 104,
-      "b": 108
-    },
-    "hex": "#9D686C",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-24 - VE000 - REPOLHO ROXO",
-    "rgb": {
-      "r": 127,
-      "g": 63,
-      "b": 85
-    },
-    "hex": "#7F3F55",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-25 - VL000 - PORCELANA",
-    "rgb": {
-      "r": 207,
-      "g": 190,
-      "b": 183
-    },
-    "hex": "#CFBEB7",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-27 - VL000 - PÊSSEGO SUAVE",
-    "rgb": {
-      "r": 229,
-      "g": 192,
-      "b": 169
-    },
-    "hex": "#E5C0A9",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-30 - VO000 - TULIPA REAL",
-    "rgb": {
-      "r": 193,
-      "g": 114,
-      "b": 124
-    },
-    "hex": "#C1727C",
     "lab": null,
     "lrv": null,
     "ncs": null,
