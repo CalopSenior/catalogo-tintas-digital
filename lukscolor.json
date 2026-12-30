@@ -2093,45 +2093,6 @@
     "espectro": null
   },
   {
-    "nome": "LKS CERÂMICA ÔNIX - VM000 - Cerâmica Ônix",
-    "rgb": {
-      "r": 174,
-      "g": 96,
-      "b": 80
-    },
-    "hex": "#AE6050",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "LKS CERÂMICA TELHA - VL000 - Cerâmica Telha",
-    "rgb": {
-      "r": 176,
-      "g": 102,
-      "b": 77
-    },
-    "hex": "#B0664D",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "LKS VERMELHO ÓXIDO - VM000 - Vermelho Óxido",
-    "rgb": {
-      "r": 147,
-      "g": 77,
-      "b": 65
-    },
-    "hex": "#934D41",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "QGP186 - VL000 - Damasco",
     "rgb": {
       "r": 228,
@@ -27170,19 +27131,6 @@
     "espectro": null
   },
   {
-    "nome": "LKS GRAFITE - CE000 - Grafite",
-    "rgb": {
-      "r": 86,
-      "g": 86,
-      "b": 85
-    },
-    "hex": "#565655",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "LKS PÉROLA - LJ000 - Pérola",
     "rgb": {
       "r": 249,
@@ -29575,19 +29523,6 @@
     "espectro": null
   },
   {
-    "nome": "PRONTA029 - LJ000 - Imbuia",
-    "rgb": {
-      "r": 188,
-      "g": 140,
-      "b": 72
-    },
-    "hex": "#BC8C48",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PRONTA030 - VL000 - Cobre Exterior",
     "rgb": {
       "r": 168,
@@ -29595,19 +29530,6 @@
       "b": 100
     },
     "hex": "#A87D64",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PRONTA031 - VL000 - Canela",
-    "rgb": {
-      "r": 208,
-      "g": 113,
-      "b": 56
-    },
-    "hex": "#D07138",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -29751,19 +29673,6 @@
       "b": 112
     },
     "hex": "#747370",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PRONTA043 - VL000 - Mogno",
-    "rgb": {
-      "r": 177,
-      "g": 92,
-      "b": 61
-    },
-    "hex": "#B15C3D",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -29991,19 +29900,6 @@
     "espectro": null
   },
   {
-    "nome": "PRONTA061 - VM000 - Cedro",
-    "rgb": {
-      "r": 129,
-      "g": 70,
-      "b": 60
-    },
-    "hex": "#81463C",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PRONTA062 - CI000 - Verde Folha",
     "rgb": {
       "r": 65,
@@ -30089,32 +29985,6 @@
       "b": 123
     },
     "hex": "#7C267B",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PRONTA069 - VM000 - Ipê",
-    "rgb": {
-      "r": 83,
-      "g": 66,
-      "b": 61
-    },
-    "hex": "#53423D",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PRONTA070 - VL000 - Nogueira",
-    "rgb": {
-      "r": 73,
-      "g": 65,
-      "b": 62
-    },
-    "hex": "#49413E",
     "lab": null,
     "lrv": null,
     "ncs": null,

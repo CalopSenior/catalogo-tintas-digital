@@ -25968,32 +25968,6 @@
     "espectro": null
   },
   {
-    "nome": "CP003 - Amarelo 2",
-    "rgb": {
-      "r": 254,
-      "g": 203,
-      "b": 1
-    },
-    "hex": "#FECB01",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "CP004 - Amarelo 3",
-    "rgb": {
-      "r": 255,
-      "g": 200,
-      "b": 1
-    },
-    "hex": "#FFC801",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "CP005 - Amarelo Canário",
     "rgb": {
       "r": 251,
