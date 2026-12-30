@@ -6201,19 +6201,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1053-5 - VM000 - SHOT DE LICOR",
-    "rgb": {
-      "r": 183,
-      "g": 142,
-      "b": 139
-    },
-    "hex": "#B78E8B",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1053-6 - VM000 - CUME DE ARGILA",
     "rgb": {
       "r": 151,
@@ -6234,19 +6221,6 @@
       "b": 62
     },
     "hex": "#6E403E",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1053-5 - VM000 - CUME DE ARGILA",
-    "rgb": {
-      "r": 151,
-      "g": 106,
-      "b": 102
-    },
-    "hex": "#976A66",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -8541,19 +8515,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1079-2 - CI000 - PORTO DE PEDRA",
-    "rgb": {
-      "r": 171,
-      "g": 233,
-      "b": 216
-    },
-    "hex": "#ABE9D8",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1079-3 - VL000 - CREME DE CACAU",
     "rgb": {
       "r": 220,
@@ -8613,19 +8574,6 @@
       "b": 61
     },
     "hex": "#76563D",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1079-2 - BR000 - PORTO DE PEDRA",
-    "rgb": {
-      "r": 233,
-      "g": 224,
-      "b": 216
-    },
-    "hex": "#E9E0D8",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -19279,19 +19227,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1143-1 - BR000 - NÉVOA DELICADA",
-    "rgb": {
-      "r": 225,
-      "g": 235,
-      "b": 229
-    },
-    "hex": "#E1EBE5",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1143-2 - CC000 - ADORMECER",
     "rgb": {
       "r": 199,
@@ -19364,19 +19299,6 @@
       "b": 81
     },
     "hex": "#2D5951",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1143-1 - CC000 - NÉVOA DELICADA",
-    "rgb": {
-      "r": 199,
-      "g": 214,
-      "b": 210
-    },
-    "hex": "#C7D6D2",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -19526,19 +19448,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1145-3 - AE000 - BANHO DE MAR",
-    "rgb": {
-      "r": 182,
-      "g": 204,
-      "b": 200
-    },
-    "hex": "#B6CCC8",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1145-4 - AE000 - AZUL ANTIGO",
     "rgb": {
       "r": 167,
@@ -19585,19 +19494,6 @@
       "b": 79
     },
     "hex": "#3B4F4F",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1145-3 - BR000 - AZUL PEROLADO",
-    "rgb": {
-      "r": 214,
-      "g": 229,
-      "b": 227
-    },
-    "hex": "#D6E5E3",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -20436,32 +20332,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1153-7 - MX000 - NOITE SILENCIOSA",
-    "rgb": {
-      "r": 81,
-      "g": 74,
-      "b": 89
-    },
-    "hex": "#514A59",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1153-7 - AZ000 - NOITE SILENCIOSA",
-    "rgb": {
-      "r": 51,
-      "g": 74,
-      "b": 89
-    },
-    "hex": "#334A59",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1154-1 - BR000 - ESTRELA CADENTE",
     "rgb": {
       "r": 236,
@@ -20930,19 +20800,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG1159-2 - AZ000 - AZUL ANGELICAL",
-    "rgb": {
-      "r": 163,
-      "g": 187,
-      "b": 206
-    },
-    "hex": "#A3BBCE",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG1159-3 - AZ000 - AZUL ANGELICAL",
     "rgb": {
       "r": 163,
@@ -21002,19 +20859,6 @@
       "b": 105
     },
     "hex": "#255269",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG1159-2 - AZ000 - SENTIMENTOS",
-    "rgb": {
-      "r": 196,
-      "g": 210,
-      "b": 221
-    },
-    "hex": "#C4D2DD",
     "lab": null,
     "lrv": null,
     "ncs": null,
@@ -40001,19 +39845,6 @@
     "espectro": null
   },
   {
-    "nome": "PPG18-13 - BR000 - PIRULITO",
-    "rgb": {
-      "r": 236,
-      "g": 232,
-      "b": 222
-    },
-    "hex": "#ECE8DE",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PPG18-14 - VL000 - ROSA PRIMAVERA",
     "rgb": {
       "r": 225,
@@ -40268,19 +40099,6 @@
       "b": 222
     },
     "hex": "#ECE8DE",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "PPG18-13 - VL000 - PIRULITO",
-    "rgb": {
-      "r": 239,
-      "g": 218,
-      "b": 207
-    },
-    "hex": "#EFDACF",
     "lab": null,
     "lrv": null,
     "ncs": null,

@@ -91,19 +91,6 @@
     "espectro": null
   },
   {
-    "nome": "QYG823 - VM000 - Vermelho Óxido",
-    "rgb": {
-      "r": 147,
-      "g": 77,
-      "b": 65
-    },
-    "hex": "#934D41",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
     "nome": "PR000160 - VO000 - Vermelho",
     "rgb": {
       "r": 188,
@@ -111,19 +98,6 @@
       "b": 57
     },
     "hex": "#BC3439",
-    "lab": null,
-    "lrv": null,
-    "ncs": null,
-    "espectro": null
-  },
-  {
-    "nome": "QYG823 - VM000 - Vermelho Óxido",
-    "rgb": {
-      "r": 107,
-      "g": 73,
-      "b": 64
-    },
-    "hex": "#6B4940",
     "lab": null,
     "lrv": null,
     "ncs": null,
